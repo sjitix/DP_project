@@ -1,0 +1,931 @@
+code,language,script,tokenizer,tokens,token_ratio,alphabet,wiki_code,wiki_language,articles
+ace_Arab,ace,Arab,GPT-4,102556,3.772937973659039,other,ace,Acehnese,13086.0
+ace_Latn,ace,Latn,GPT-4,54210,1.9943344860569494,Latin,ace,Acehnese,13086.0
+acm_Arab,acm,Arab,GPT-4,80913,2.9767125303509676,other,ar,Arabic,1341488.0
+acq_Arab,acq,Arab,GPT-4,81630,3.003090280332573,other,ar,Arabic,1341488.0
+aeb_Arab,aeb,Arab,GPT-4,79176,2.9128099477595466,other,ar,Arabic,1341488.0
+afr_Latn,afr,Latn,GPT-4,45897,1.6885071002869545,Latin,af,Afrikaans,147966.0
+ajp_Arab,ajp,Arab,GPT-4,76977,2.8319108233389745,other,ar,Arabic,1341488.0
+als_Latn,als,Latn,GPT-4,61062,2.2464130674711207,Latin,als,Alemannic,31885.0
+amh_Ethi,amh,Ethi,GPT-4,206404,7.593407401957178,other,am,Amharic,15752.0
+apc_Arab,apc,Arab,GPT-4,76568,2.81686410124347,other,ar,Arabic,1341488.0
+arb_Arab,arb,Arab,GPT-4,82288,3.0272974762710616,other,ar,Arabic,1341488.0
+arb_Latn,arb,Latn,GPT-4,66586,2.4496357883893753,Latin,ar,Arabic,1341488.0
+ars_Arab,ars,Arab,GPT-4,82417,3.032043263924656,other,ar,Arabic,1341488.0
+ary_Arab,ary,Arab,GPT-4,80384,2.957251122066073,other,ary,Moroccan Arabic,21274.0
+arz_Arab,arz,Arab,GPT-4,80244,2.9521006548451183,other,arz,Egyptian Arabic,1634282.0
+asm_Beng,asm,Beng,GPT-4,167224,6.15201236112133,other,as,Assamese,26844.0
+ast_Latn,ast,Latn,GPT-4,43184,1.5886984033551614,Latin,ast,Asturian,141795.0
+awa_Deva,awa,Deva,GPT-4,129015,4.746339489367964,other,awa,Awadhi,3023.0
+ayr_Latn,ayr,Latn,GPT-4,59162,2.176513869472445,Latin,ay,Aymara,5306.0
+azb_Arab,azb,Arab,GPT-4,90275,3.321131631226547,other,azb,South Azerbaijani,244984.0
+azj_Latn,azj,Latn,GPT-4,71731,2.638915458759473,Latin,az,Azerbaijani,219837.0
+bak_Cyrl,bak,Cyrl,GPT-4,115687,4.256015009933044,other,ba,Bashkir,64321.0
+bam_Latn,bam,Latn,GPT-4,69553,2.558788904422044,Latin,bm,Bambara,931.0
+ban_Latn,ban,Latn,GPT-4,48689,1.7912221322934294,Latin,ban,Balinese,39645.0
+bel_Cyrl,bel,Cyrl,GPT-4,95089,3.498234125524244,other,be,Belarusian,277874.0
+ben_Beng,ben,Beng,GPT-4,157626,5.798911044073284,other,bn,Bangla,193524.0
+bjn_Arab,bjn,Arab,GPT-4,102640,3.776028253991612,other,bjn,Banjar,12564.0
+bjn_Latn,bjn,Latn,GPT-4,46479,1.7099183283054964,Latin,bjn,Banjar,12564.0
+bod_Tibt,bod,Tibt,GPT-4,304033,11.185085718490177,other,bo,Tibetan,8114.0
+bos_Latn,bos,Latn,GPT-4,50913,1.8730409830034582,Latin,bs,Bosnian,99218.0
+bug_Latn,bug,Latn,GPT-4,53385,1.9639835185048928,Latin,bug,Buginese,15974.0
+bul_Cyrl,bul,Cyrl,GPT-4,71509,2.6307482893091017,other,bg,Bulgarian,313459.0
+cat_Latn,cat,Latn,GPT-4,46482,1.710028695460231,Latin,ca,Catalan,809468.0
+ceb_Latn,ceb,Latn,GPT-4,52471,1.9303583253623722,Latin,ceb,Cebuano,6116380.0
+ces_Latn,ces,Latn,GPT-4,57116,2.101243469943345,Latin,cs,Czech,603661.0
+ckb_Arab,ckb,Arab,GPT-4,130360,4.795820763740711,other,ckb,Central Kurdish,85516.0
+crh_Latn,crh,Latn,GPT-4,57362,2.1102935766315944,Latin,crh,Crimean Tatar,29955.0
+cym_Latn,cym,Latn,GPT-4,58030,2.1348686630858658,Latin,cy,Welsh,284935.0
+dan_Latn,dan,Latn,GPT-4,44244,1.627694798028107,Latin,da,Danish,317056.0
+deu_Latn,deu,Latn,GPT-4,43103,1.5857184901773231,Latin,de,German,3169348.0
+dik_Latn,dik,Latn,GPT-4,60856,2.238834522846001,Latin,din,Dinka,340.0
+dzo_Tibt,dzo,Tibt,GPT-4,330047,12.142116106246782,other,dz,Dzongkha,386.0
+ell_Grek,ell,Grek,GPT-4,139449,5.130196453535428,other,el,Greek,275759.0
+eng_Latn,eng,Latn,GPT-4,27182,1.0,Latin,en,English,7273420.0
+epo_Latn,epo,Latn,GPT-4,50712,1.8656463836362298,Latin,eo,Esperanto,391492.0
+est_Latn,est,Latn,GPT-4,50885,1.872010889559267,Latin,et,Estonian,263347.0
+eus_Latn,eus,Latn,GPT-4,51142,1.8814656758148776,Latin,eu,Basque,504105.0
+ewe_Latn,ewe,Latn,GPT-4,74321,2.7341991023471417,Latin,ee,Ewe,1481.0
+fao_Latn,fao,Latn,GPT-4,56479,2.0778088440879996,Latin,fo,Faroese,14223.0
+fij_Latn,fij,Latn,GPT-4,58777,2.1623500846148187,Latin,fj,Fijian,1729.0
+fin_Latn,fin,Latn,GPT-4,54197,1.9938562283864323,Latin,fi,Finnish,629554.0
+fon_Latn,fon,Latn,GPT-4,99536,3.661835037892723,Latin,fon,Fon,5652.0
+fra_Latn,fra,Latn,GPT-4,43710,1.6080494444853213,Latin,fr,French,2792570.0
+fur_Latn,fur,Latn,GPT-4,50268,1.8493120447354867,Latin,fur,Friulian,6086.0
+fuv_Latn,fuv,Latn,GPT-4,50364,1.8528437936869988,Latin,ff,Fula,22896.0
+gaz_Latn,gaz,Latn,GPT-4,62907,2.3142888676329925,Latin,om,Oromo,1973.0
+gla_Latn,gla,Latn,GPT-4,65564,2.4120373776764037,Latin,gd,Scottish Gaelic,15957.0
+gle_Latn,gle,Latn,GPT-4,63171,2.3240011772496505,Latin,ga,Irish,64691.0
+glg_Latn,glg,Latn,GPT-4,42448,1.5616216613935692,Latin,gl,Galician,250296.0
+grn_Latn,grn,Latn,GPT-4,58917,2.1675005518357735,Latin,gn,Guarani,6039.0
+guj_Gujr,guj,Gujr,GPT-4,208278,7.662350084614818,other,gu,Gujarati,30945.0
+hat_Latn,hat,Latn,GPT-4,47250,1.7382826870723274,Latin,ht,Haitian Creole,72154.0
+hau_Latn,hau,Latn,GPT-4,54202,1.9940401736443234,Latin,ha,Hausa,122341.0
+heb_Hebr,heb,Hebr,GPT-4,99031,3.643256566845707,other,he,Hebrew,410181.0
+hin_Deva,hin,Deva,GPT-4,129364,4.759178868368774,other,hi,Hindi,172543.0
+hrv_Latn,hrv,Latn,GPT-4,50074,1.842174968729306,Latin,hr,Croatian,237097.0
+hun_Latn,hun,Latn,GPT-4,58412,2.1489220807887572,Latin,hu,Hungarian,577238.0
+hye_Armn,hye,Armn,GPT-4,268572,9.880509160473842,other,hy,Armenian,333734.0
+ibo_Latn,ibo,Latn,GPT-4,66987,2.4643881980722537,Latin,ig,Igbo,49343.0
+ilo_Latn,ilo,Latn,GPT-4,55701,2.0491869619601206,Latin,ilo,Iloko,15528.0
+ind_Latn,ind,Latn,GPT-4,42162,1.5510999926421898,Latin,id,Indonesian,806703.0
+isl_Latn,isl,Latn,GPT-4,58147,2.1391729821205208,Latin,is,Icelandic,60663.0
+ita_Latn,ita,Latn,GPT-4,44594,1.6405709660804944,Latin,it,Italian,1998904.0
+jav_Latn,jav,Latn,GPT-4,46981,1.728386432197778,Latin,jv,Javanese,75687.0
+jpn_Jpan,jpn,Jpan,GPT-4,61583,2.265580163343389,other,ja,Japanese,1531143.0
+kab_Latn,kab,Latn,GPT-4,66971,2.4637995732470017,Latin,kab,Kabyle,7214.0
+kan_Knda,kan,Knda,GPT-4,240818,8.859465822971083,other,kn,Kannada,35395.0
+kas_Arab,kas,Arab,GPT-4,125155,4.604333750275918,other,ks,Kashmiri,12003.0
+kas_Deva,kas,Deva,GPT-4,126716,4.661761459789567,other,ks,Kashmiri,12003.0
+kat_Geor,kat,Geor,GPT-4,265053,9.75104848796998,other,ka,Georgian,202549.0
+kaz_Cyrl,kaz,Cyrl,GPT-4,102824,3.7827974394820103,other,kk,Kazakh,246600.0
+kbp_Latn,kbp,Latn,GPT-4,127857,4.703737767640351,Latin,kbp,Kabiye,1716.0
+khk_Cyrl,khk,Cyrl,GPT-4,101863,3.747443160915312,other,mn,Mongolian,28966.0
+khm_Khmr,khm,Khmr,GPT-4,236895,8.715142373629607,other,km,Khmer,13155.0
+kik_Latn,kik,Latn,GPT-4,88619,3.2602089618129644,Latin,ki,Kikuyu,3066.0
+kin_Latn,kin,Latn,GPT-4,57937,2.1314472812890886,Latin,rw,Kinyarwanda,11410.0
+kir_Cyrl,kir,Cyrl,GPT-4,95275,3.5050768891177984,other,ky,Kyrgyz,77821.0
+kmr_Latn,kmr,Latn,GPT-4,59845,2.20164079170039,Latin,ku,Kurdish,92463.0
+knc_Arab,knc,Arab,GPT-4,98501,3.623758369509234,other,knc,Central Kanuri,2170.0
+knc_Latn,knc,Latn,GPT-4,64840,2.38540210433375,Latin,knc,Central Kanuri,2170.0
+kon_Latn,kon,Latn,GPT-4,54141,1.9917960414980502,Latin,kg,Kongo,2160.0
+kor_Hang,kor,Hang,GPT-4,64338,2.3669340004414687,other,ko,Korean,775893.0
+lao_Laoo,lao,Laoo,GPT-4,259443,9.544661908615996,other,lo,Lao,5679.0
+lij_Latn,lij,Latn,GPT-4,53780,1.9785151938783019,Latin,lij,Ligurian,11691.0
+lim_Latn,lim,Latn,GPT-4,49239,1.811456110661467,Latin,li,Limburgish,15224.0
+lin_Latn,lin,Latn,GPT-4,50850,1.8707232727540284,Latin,ln,Lingala,5386.0
+lit_Latn,lit,Latn,GPT-4,59503,2.1890589360606283,Latin,lt,Lithuanian,227411.0
+lmo_Latn,lmo,Latn,GPT-4,55426,2.039069972776102,Latin,lmo,Lombard,80513.0
+ltg_Latn,ltg,Latn,GPT-4,59714,2.1968214259436394,Latin,ltg,Latgalian,1164.0
+ltz_Latn,ltz,Latn,GPT-4,53946,1.9846221764402914,Latin,lb,Luxembourgish,68332.0
+lug_Latn,lug,Latn,GPT-4,53354,1.9628430579059672,Latin,lg,Ganda,6222.0
+lvs_Latn,lvs,Latn,GPT-4,63683,2.3428371716577145,Latin,lv,Latvian,147428.0
+mag_Deva,mag,Deva,GPT-4,127301,4.6832830549628435,other,mag,Magahi,3833.0
+mai_Deva,mai,Deva,GPT-4,132546,4.876241630490766,other,mai,Maithili,14365.0
+mal_Mlym,mal,Mlym,GPT-4,242932,8.937237878007505,other,ml,Malayalam,89545.0
+mar_Deva,mar,Deva,GPT-4,137410,5.055183577367376,other,mr,Marathi,104598.0
+min_Arab,min,Arab,GPT-4,107966,3.971966742697373,other,min,Minangkabau,230224.0
+min_Latn,min,Latn,GPT-4,48361,1.7791553233757633,Latin,min,Minangkabau,230224.0
+mkd_Cyrl,mkd,Cyrl,GPT-4,75048,2.7609447428445293,other,mk,Macedonian,167338.0
+mlt_Latn,mlt,Latn,GPT-4,65712,2.4174821573099847,Latin,mt,Maltese,8119.0
+mni_Beng,mni,Beng,GPT-4,182363,6.7089618129644615,other,mni,Manipuri,10534.0
+mos_Latn,mos,Latn,GPT-4,62070,2.2834964314619968,Latin,mos,Mossi,1329.0
+mri_Latn,mri,Latn,GPT-4,64189,2.3614524317563093,Latin,mi,Māori,8070.0
+mya_Mymr,mya,Mymr,GPT-4,315796,11.617835332205136,other,my,Burmese,113665.0
+nld_Latn,nld,Latn,GPT-4,43583,1.6033772349348834,Latin,nl,Dutch,2233502.0
+nno_Latn,nno,Latn,GPT-4,44605,1.6409756456478553,Latin,nn,Norwegian Nynorsk,181608.0
+nob_Latn,nob,Latn,GPT-4,42442,1.5614009270840998,Latin,no,Norwegian,696793.0
+npi_Deva,npi,Deva,GPT-4,129516,4.764770804208667,other,ne,Nepali,30133.0
+nso_Latn,nso,Latn,GPT-4,59380,2.1845338827165035,Latin,nso,Northern Sotho,9139.0
+nya_Latn,nya,Latn,GPT-4,56584,2.0816716945037155,Latin,ny,Nyanja,1168.0
+oci_Latn,oci,Latn,GPT-4,49747,1.8301449488632182,Latin,oc,Occitan,91092.0
+ory_Orya,ory,Orya,GPT-4,337072,12.40055919358399,other,or,Odia,21328.0
+pag_Latn,pag,Latn,GPT-4,42248,1.5542638510779192,Latin,pag,Pangasinan,2654.0
+pan_Guru,pan,Guru,GPT-4,213407,7.851041130159665,other,pa,Punjabi,59763.0
+pap_Latn,pap,Latn,GPT-4,47502,1.7475535280700463,Latin,pap,Papiamento,5861.0
+pbt_Arab,pbt,Arab,GPT-4,102084,3.7555735413141047,other,ps,Pashto,21384.0
+pes_Arab,pes,Arab,GPT-4,88513,3.25630932234567,other,fa,Persian,1120860.0
+plt_Latn,plt,Latn,GPT-4,61139,2.249245824442646,Latin,mg,Malagasy,104535.0
+pol_Latn,pol,Latn,GPT-4,52026,1.9139871974100509,Latin,pl,Polish,1716686.0
+por_Latn,por,Latn,GPT-4,40179,1.4781473033625192,Latin,pt,Portuguese,1191949.0
+prs_Arab,prs,Arab,GPT-4,85580,3.1484070340666617,other,fa,Persian,1120860.0
+quy_Latn,quy,Latn,GPT-4,56598,2.082186741225811,Latin,qu,Quechua,24734.0
+ron_Latn,ron,Latn,GPT-4,51012,1.876683099109705,Latin,ro,Romanian,551061.0
+run_Latn,run,Latn,GPT-4,58144,2.1390626149657863,Latin,rn,Rundi,730.0
+rus_Cyrl,rus,Cyrl,GPT-4,66928,2.462217644029137,other,ru,Russian,2133009.0
+sag_Latn,sag,Latn,GPT-4,56547,2.0803104995953206,Latin,sg,Sango,378.0
+san_Deva,san,Deva,GPT-4,134349,4.942572290486352,other,sa,Sanskrit,12593.0
+sat_Olck,sat,Olck,GPT-4,346245,12.73802516371128,other,sat,Santali,16717.0
+scn_Latn,scn,Latn,GPT-4,54380,2.000588624825252,Latin,scn,Sicilian,26376.0
+shn_Mymr,shn,Mymr,GPT-4,407164,14.97917739680671,other,shn,Shan,57100.0
+sin_Sinh,sin,Sinh,GPT-4,235883,8.677911853432418,other,si,Sinhala,26041.0
+slk_Latn,slk,Latn,GPT-4,57882,2.1294238834522847,Latin,sk,Slovak,262727.0
+slv_Latn,slv,Latn,GPT-4,51225,1.8845191670958723,Latin,sl,Slovenian,200125.0
+smo_Latn,smo,Latn,GPT-4,61931,2.27838275329262,Latin,sm,Samoan,1208.0
+sna_Latn,sna,Latn,GPT-4,58014,2.1342800382606137,Latin,sn,Shona,11930.0
+snd_Arab,snd,Arab,GPT-4,108231,3.9817158413656095,other,sd,Sindhi,23950.0
+som_Latn,som,Latn,GPT-4,60010,2.2077109852108014,Latin,so,Somali,14198.0
+sot_Latn,sot,Latn,GPT-4,60162,2.2133029210506954,Latin,st,Southern Sotho,2303.0
+spa_Latn,spa,Latn,GPT-4,41974,1.5441836509454787,Latin,es,Spanish,2153891.0
+srd_Latn,srd,Latn,GPT-4,54037,1.9879699801339121,Latin,sc,Sardinian,7860.0
+srp_Cyrl,srp,Cyrl,GPT-4,78865,2.901368552718711,other,sr,Serbian,711873.0
+ssw_Latn,ssw,Latn,GPT-4,58899,2.166838348907365,Latin,ss,Swati,1197.0
+sun_Latn,sun,Latn,GPT-4,49397,1.8172687808108308,Latin,su,Sundanese,63068.0
+swe_Latn,swe,Latn,GPT-4,42861,1.5768155396953867,Latin,sv,Swedish,2631551.0
+swh_Latn,swh,Latn,GPT-4,53119,1.9541976307850784,Latin,sw,Swahili,139470.0
+szl_Latn,szl,Latn,GPT-4,59404,2.1854168199543818,Latin,szl,Silesian,61805.0
+tam_Taml,tam,Taml,GPT-4,207772,7.6437348245162235,other,ta,Tamil,192662.0
+tat_Cyrl,tat,Cyrl,GPT-4,101354,3.728717533661982,other,tt,Tatar,710326.0
+tel_Telu,tel,Telu,GPT-4,225286,8.2880582738577,other,te,Telugu,132021.0
+tgk_Cyrl,tgk,Cyrl,GPT-4,98431,3.6211831358987565,other,tg,Tajik,119816.0
+tgl_Latn,tgl,Latn,GPT-4,56024,2.0610698256198954,Latin,tl,Tagalog,50893.0
+tha_Thai,tha,Thai,GPT-4,118297,4.3520344345522775,other,th,Thai,190453.0
+tir_Ethi,tir,Ethi,GPT-4,211420,7.777941284673681,other,ti,Tigrinya,376.0
+tpi_Latn,tpi,Latn,GPT-4,55504,2.0419395187992055,Latin,tpi,Tok Pisin,1418.0
+tsn_Latn,tsn,Latn,GPT-4,61568,2.2650283275697154,Latin,tn,Tswana,6133.0
+tso_Latn,tso,Latn,GPT-4,61379,2.258075196821426,Latin,ts,Tsonga,1329.0
+tuk_Latn,tuk,Latn,GPT-4,65442,2.407549113383857,Latin,tk,Turkmen,7364.0
+tum_Latn,tum,Latn,GPT-4,70053,2.577183430211169,Latin,tum,Tumbuka,20270.0
+tur_Latn,tur,Latn,GPT-4,52222,1.921197851519388,Latin,tr,Turkish,712313.0
+twi_Latn,twi,Latn,GPT-4,68002,2.5017290854241776,Latin,tw,Twi,4749.0
+uig_Arab,uig,Arab,GPT-4,140539,5.170296519755721,other,ug,Uyghur,9766.0
+ukr_Cyrl,ukr,Cyrl,GPT-4,80652,2.967110587889044,other,uk,Ukrainian,1445516.0
+urd_Arab,urd,Arab,GPT-4,117958,4.33956294606725,other,ur,Urdu,737180.0
+uzn_Latn,uzn,Latn,GPT-4,58932,2.1680523876094475,Latin,uz,Uzbek,377128.0
+vec_Latn,vec,Latn,GPT-4,46350,1.705172540651902,Latin,vec,Venetian,69640.0
+vie_Latn,vie,Latn,GPT-4,66427,2.4437863291884336,Latin,vi,Vietnamese,1306631.0
+war_Latn,war,Latn,GPT-4,53137,1.9548598337134868,Latin,war,Waray,1267104.0
+wol_Latn,wol,Latn,GPT-4,52513,1.9319034655286587,Latin,wo,Wolof,1766.0
+xho_Latn,xho,Latn,GPT-4,55859,2.0549996321094843,Latin,xh,Xhosa,2603.0
+ydd_Hebr,ydd,Hebr,GPT-4,150523,5.537598410712972,other,yi,Yiddish,15860.0
+yor_Latn,yor,Latn,GPT-4,80247,2.9522110219998527,Latin,yo,Yoruba,41391.0
+yue_Hant,yue,Hant,GPT-4,56853,2.091567949378265,other,zh,Chinese,1569019.0
+zho_Hans,zho,Hans,GPT-4,50811,1.8692884997424766,other,zh,Chinese,1569019.0
+zho_Hant,zho,Hant,GPT-4,58198,2.1410492237510117,other,zh,Chinese,1569019.0
+zsm_Latn,zsm,Latn,GPT-4,43979,1.6179456993598704,Latin,ms,Malay,445826.0
+zul_Latn,zul,Latn,GPT-4,60145,2.212677507173865,Latin,zu,Zulu,13114.0
+ace_Arab,ace,Arab,GPT-4o,70305,2.6161946935585902,other,ace,Acehnese,13086.0
+ace_Latn,ace,Latn,GPT-4o,48783,1.8153164886689241,Latin,ace,Acehnese,13086.0
+acm_Arab,acm,Arab,GPT-4o,37097,1.3804562199977672,other,ar,Arabic,1341488.0
+acq_Arab,acq,Arab,GPT-4o,37351,1.3899080861831579,other,ar,Arabic,1341488.0
+aeb_Arab,aeb,Arab,GPT-4o,38176,1.420608045249879,other,ar,Arabic,1341488.0
+afr_Latn,afr,Latn,GPT-4o,38362,1.42752949056674,Latin,af,Afrikaans,147966.0
+ajp_Arab,ajp,Arab,GPT-4o,36011,1.3400439102444832,other,ar,Arabic,1341488.0
+als_Latn,als,Latn,GPT-4o,49212,1.8312804673836192,Latin,als,Alemannic,31885.0
+amh_Ethi,amh,Ethi,GPT-4o,155290,5.7786625981468385,other,am,Amharic,15752.0
+apc_Arab,apc,Arab,GPT-4o,36157,1.345476872697503,other,ar,Arabic,1341488.0
+arb_Arab,arb,Arab,GPT-4o,37117,1.3812004614296878,other,ar,Arabic,1341488.0
+arb_Latn,arb,Latn,GPT-4o,60544,2.252967662709783,Latin,ar,Arabic,1341488.0
+ars_Arab,ars,Arab,GPT-4o,37236,1.3856286979496149,other,ar,Arabic,1341488.0
+ary_Arab,ary,Arab,GPT-4o,39849,1.48286384103003,other,ary,Moroccan Arabic,21274.0
+arz_Arab,arz,Arab,GPT-4o,37772,1.4055743683250848,other,arz,Egyptian Arabic,1634282.0
+asm_Beng,asm,Beng,GPT-4o,53440,1.9886131060916161,other,as,Assamese,26844.0
+ast_Latn,ast,Latn,GPT-4o,38260,1.4237338592639452,Latin,ast,Asturian,141795.0
+awa_Deva,awa,Deva,GPT-4o,45862,1.706620027536933,other,awa,Awadhi,3023.0
+ayr_Latn,ayr,Latn,GPT-4o,52120,1.9394931715848622,Latin,ay,Aymara,5306.0
+azb_Arab,azb,Arab,GPT-4o,49934,1.8581475830759497,other,azb,South Azerbaijani,244984.0
+azj_Latn,azj,Latn,GPT-4o,46078,1.7146578350016746,Latin,az,Azerbaijani,219837.0
+bak_Cyrl,bak,Cyrl,GPT-4o,46908,1.745543854426376,other,ba,Bashkir,64321.0
+bam_Latn,bam,Latn,GPT-4o,54775,2.0382912216723104,Latin,bm,Bambara,931.0
+ban_Latn,ban,Latn,GPT-4o,42254,1.5723588732184721,Latin,ban,Balinese,39645.0
+bel_Cyrl,bel,Cyrl,GPT-4o,53357,1.985524504149146,other,be,Belarusian,277874.0
+ben_Beng,ben,Beng,GPT-4o,45592,1.696572768206006,other,bn,Bangla,193524.0
+bjn_Arab,bjn,Arab,GPT-4o,68271,2.540505339932274,other,bjn,Banjar,12564.0
+bjn_Latn,bjn,Latn,GPT-4o,38913,1.44803334201615,Latin,bjn,Banjar,12564.0
+bod_Tibt,bod,Tibt,GPT-4o,217625,8.098277081085104,other,bo,Tibetan,8114.0
+bos_Latn,bos,Latn,GPT-4o,40309,1.499981393964202,Latin,bs,Bosnian,99218.0
+bug_Latn,bug,Latn,GPT-4o,46734,1.7390689539686675,Latin,bug,Buginese,15974.0
+bul_Cyrl,bul,Cyrl,GPT-4o,46038,1.7131693521378335,other,bg,Bulgarian,313459.0
+cat_Latn,cat,Latn,GPT-4o,39849,1.48286384103003,Latin,ca,Catalan,809468.0
+ceb_Latn,ceb,Latn,GPT-4o,45021,1.6753246753246753,Latin,ceb,Cebuano,6116380.0
+ces_Latn,ces,Latn,GPT-4o,42911,1.596807204257061,Latin,cs,Czech,603661.0
+ckb_Arab,ckb,Arab,GPT-4o,74443,2.770178245822945,other,ckb,Central Kurdish,85516.0
+crh_Latn,crh,Latn,GPT-4o,46301,1.7229561269675884,Latin,crh,Crimean Tatar,29955.0
+cym_Latn,cym,Latn,GPT-4o,46739,1.7392550143266476,Latin,cy,Welsh,284935.0
+dan_Latn,dan,Latn,GPT-4o,37486,1.3949317158486212,Latin,da,Danish,317056.0
+deu_Latn,deu,Latn,GPT-4o,35224,1.310758009898411,Latin,de,German,3169348.0
+dik_Latn,dik,Latn,GPT-4o,49931,1.8580359468611618,Latin,din,Dinka,340.0
+dzo_Tibt,dzo,Tibt,GPT-4o,241756,8.996241580768801,other,dz,Dzongkha,386.0
+ell_Grek,ell,Grek,GPT-4o,57519,2.140401146131805,other,el,Greek,275759.0
+eng_Latn,eng,Latn,GPT-4o,26873,1.0,Latin,en,English,7273420.0
+epo_Latn,epo,Latn,GPT-4o,41007,1.525955419938228,Latin,eo,Esperanto,391492.0
+est_Latn,est,Latn,GPT-4o,40184,1.4953298850146988,Latin,et,Estonian,263347.0
+eus_Latn,eus,Latn,GPT-4o,43098,1.6037658616455177,Latin,eu,Basque,504105.0
+ewe_Latn,ewe,Latn,GPT-4o,62879,2.3398578498865032,Latin,ee,Ewe,1481.0
+fao_Latn,fao,Latn,GPT-4o,44469,1.6547836118036692,Latin,fo,Faroese,14223.0
+fij_Latn,fij,Latn,GPT-4o,49776,1.8522680757637777,Latin,fj,Fijian,1729.0
+fin_Latn,fin,Latn,GPT-4o,41958,1.5613441000260484,Latin,fi,Finnish,629554.0
+fon_Latn,fon,Latn,GPT-4o,77545,2.885610091913817,Latin,fon,Fon,5652.0
+fra_Latn,fra,Latn,GPT-4o,36808,1.3697019313065157,Latin,fr,French,2792570.0
+fur_Latn,fur,Latn,GPT-4o,46556,1.732445205224575,Latin,fur,Friulian,6086.0
+fuv_Latn,fuv,Latn,GPT-4o,43017,1.6007516838462397,Latin,ff,Fula,22896.0
+gaz_Latn,gaz,Latn,GPT-4o,50501,1.8792468276708965,Latin,om,Oromo,1973.0
+gla_Latn,gla,Latn,GPT-4o,53453,1.9890968630223644,Latin,gd,Scottish Gaelic,15957.0
+gle_Latn,gle,Latn,GPT-4o,49672,1.848398020317791,Latin,ga,Irish,64691.0
+glg_Latn,glg,Latn,GPT-4o,35880,1.335169128865404,Latin,gl,Galician,250296.0
+grn_Latn,grn,Latn,GPT-4o,47785,1.7781788412160906,Latin,gn,Guarani,6039.0
+guj_Gujr,guj,Gujr,GPT-4o,48135,1.7912030662746996,other,gu,Gujarati,30945.0
+hat_Latn,hat,Latn,GPT-4o,37945,1.4120120567111971,Latin,ht,Haitian Creole,72154.0
+hau_Latn,hau,Latn,GPT-4o,41660,1.5502549026904329,Latin,ha,Hausa,122341.0
+heb_Hebr,heb,Hebr,GPT-4o,39861,1.4833103858891825,other,he,Hebrew,410181.0
+hin_Deva,hin,Deva,GPT-4o,42292,1.5737729319391212,other,hi,Hindi,172543.0
+hrv_Latn,hrv,Latn,GPT-4o,39758,1.4794775425147917,Latin,hr,Croatian,237097.0
+hun_Latn,hun,Latn,GPT-4o,48209,1.7939567595728054,Latin,hu,Hungarian,577238.0
+hye_Armn,hye,Armn,GPT-4o,48032,1.7873702229003088,other,hy,Armenian,333734.0
+ibo_Latn,ibo,Latn,GPT-4o,44757,1.6655006884233245,Latin,ig,Igbo,49343.0
+ilo_Latn,ilo,Latn,GPT-4o,49533,1.8432255423659436,Latin,ilo,Iloko,15528.0
+ind_Latn,ind,Latn,GPT-4o,33570,1.2492092434785844,Latin,id,Indonesian,806703.0
+isl_Latn,isl,Latn,GPT-4o,43227,1.6085662188814052,Latin,is,Icelandic,60663.0
+ita_Latn,ita,Latn,GPT-4o,39479,1.4690953745395006,Latin,it,Italian,1998904.0
+jav_Latn,jav,Latn,GPT-4o,36826,1.3703717485952442,Latin,jv,Javanese,75687.0
+jpn_Jpan,jpn,Jpan,GPT-4o,44559,1.6581326982473115,other,ja,Japanese,1531143.0
+kab_Latn,kab,Latn,GPT-4o,57481,2.1389870874111563,Latin,kab,Kabyle,7214.0
+kan_Knda,kan,Knda,GPT-4o,52975,1.971309492799464,other,kn,Kannada,35395.0
+kas_Arab,kas,Arab,GPT-4o,70110,2.6089383395973655,other,ks,Kashmiri,12003.0
+kas_Deva,kas,Deva,GPT-4o,60030,2.233840657909426,other,ks,Kashmiri,12003.0
+kat_Geor,kat,Geor,GPT-4o,47980,1.7854351951773155,other,ka,Georgian,202549.0
+kaz_Cyrl,kaz,Cyrl,GPT-4o,42609,1.5855691586350613,other,kk,Kazakh,246600.0
+kbp_Latn,kbp,Latn,GPT-4o,104832,3.9010158895545715,Latin,kbp,Kabiye,1716.0
+khk_Cyrl,khk,Cyrl,GPT-4o,50793,1.890112752576936,other,mn,Mongolian,28966.0
+khm_Khmr,khm,Khmr,GPT-4o,89642,3.3357645220109404,other,km,Khmer,13155.0
+kik_Latn,kik,Latn,GPT-4o,69832,2.5985933836936703,Latin,ki,Kikuyu,3066.0
+kin_Latn,kin,Latn,GPT-4o,46030,1.7128716555650654,Latin,rw,Kinyarwanda,11410.0
+kir_Cyrl,kir,Cyrl,GPT-4o,44975,1.6736129200312582,other,ky,Kyrgyz,77821.0
+kmr_Latn,kmr,Latn,GPT-4o,54197,2.016782644289808,Latin,ku,Kurdish,92463.0
+knc_Arab,knc,Arab,GPT-4o,74239,2.7625869832173557,other,knc,Central Kanuri,2170.0
+knc_Latn,knc,Latn,GPT-4o,57112,2.125255832992223,Latin,knc,Central Kanuri,2170.0
+kon_Latn,kon,Latn,GPT-4o,47266,1.758865776057753,Latin,kg,Kongo,2160.0
+kor_Hang,kor,Hang,GPT-4o,39566,1.472332824768355,other,ko,Korean,775893.0
+lao_Laoo,lao,Laoo,GPT-4o,221164,8.229970602463439,other,lo,Lao,5679.0
+lij_Latn,lij,Latn,GPT-4o,48625,1.8094369813567521,Latin,lij,Ligurian,11691.0
+lim_Latn,lim,Latn,GPT-4o,43140,1.6053287686525508,Latin,li,Limburgish,15224.0
+lin_Latn,lin,Latn,GPT-4o,43452,1.616938934990511,Latin,ln,Lingala,5386.0
+lit_Latn,lit,Latn,GPT-4o,45032,1.6757340081122316,Latin,lt,Lithuanian,227411.0
+lmo_Latn,lmo,Latn,GPT-4o,49557,1.8441186320842482,Latin,lmo,Lombard,80513.0
+ltg_Latn,ltg,Latn,GPT-4o,50671,1.8855728798422209,Latin,ltg,Latgalian,1164.0
+ltz_Latn,ltz,Latn,GPT-4o,44823,1.6679566851486622,Latin,lb,Luxembourgish,68332.0
+lug_Latn,lug,Latn,GPT-4o,44673,1.6623748744092584,Latin,lg,Ganda,6222.0
+lvs_Latn,lvs,Latn,GPT-4o,48725,1.8131581885163548,Latin,lv,Latvian,147428.0
+mag_Deva,mag,Deva,GPT-4o,46142,1.7170394075838202,other,mag,Magahi,3833.0
+mai_Deva,mai,Deva,GPT-4o,47257,1.7585308674133888,other,mai,Maithili,14365.0
+mal_Mlym,mal,Mlym,GPT-4o,52584,1.9567595728054181,other,ml,Malayalam,89545.0
+mar_Deva,mar,Deva,GPT-4o,48965,1.822089085699401,other,mr,Marathi,104598.0
+min_Arab,min,Arab,GPT-4o,71482,2.6599933018271127,other,min,Minangkabau,230224.0
+min_Latn,min,Latn,GPT-4o,41924,1.5600788895917836,Latin,min,Minangkabau,230224.0
+mkd_Cyrl,mkd,Cyrl,GPT-4o,47955,1.7845048933874148,other,mk,Macedonian,167338.0
+mlt_Latn,mlt,Latn,GPT-4o,50208,1.868343690693261,Latin,mt,Maltese,8119.0
+mni_Beng,mni,Beng,GPT-4o,82575,3.0727868120418265,other,mni,Manipuri,10534.0
+mos_Latn,mos,Latn,GPT-4o,54711,2.035909649090165,Latin,mos,Mossi,1329.0
+mri_Latn,mri,Latn,GPT-4o,49100,1.8271127153648643,Latin,mi,Māori,8070.0
+mya_Mymr,mya,Mymr,GPT-4o,85029,3.1641052357384734,other,my,Burmese,113665.0
+nld_Latn,nld,Latn,GPT-4o,33514,1.247125367469207,Latin,nl,Dutch,2233502.0
+nno_Latn,nno,Latn,GPT-4o,37806,1.4068395787593495,Latin,nn,Norwegian Nynorsk,181608.0
+nob_Latn,nob,Latn,GPT-4o,36254,1.3490864436423176,Latin,no,Norwegian,696793.0
+npi_Deva,npi,Deva,GPT-4o,43377,1.614148029620809,other,ne,Nepali,30133.0
+nso_Latn,nso,Latn,GPT-4o,50005,1.8607896401592676,Latin,nso,Northern Sotho,9139.0
+nya_Latn,nya,Latn,GPT-4o,43324,1.6121757898262197,Latin,ny,Nyanja,1168.0
+oci_Latn,oci,Latn,GPT-4o,43030,1.601235440776988,Latin,oc,Occitan,91092.0
+ory_Orya,ory,Orya,GPT-4o,133961,4.984966323075206,other,or,Odia,21328.0
+pag_Latn,pag,Latn,GPT-4o,38385,1.4283853682134484,Latin,pag,Pangasinan,2654.0
+pan_Guru,pan,Guru,GPT-4o,70345,2.6176831764224313,other,pa,Punjabi,59763.0
+pap_Latn,pap,Latn,GPT-4o,42571,1.5841550999144123,Latin,pap,Papiamento,5861.0
+pbt_Arab,pbt,Arab,GPT-4o,46064,1.7141368659993301,other,ps,Pashto,21384.0
+pes_Arab,pes,Arab,GPT-4o,41116,1.5300115357421948,other,fa,Persian,1120860.0
+plt_Latn,plt,Latn,GPT-4o,48172,1.7925799129237525,Latin,mg,Malagasy,104535.0
+pol_Latn,pol,Latn,GPT-4o,44032,1.6385219365162058,Latin,pl,Polish,1716686.0
+por_Latn,por,Latn,GPT-4o,32922,1.2250958210843597,Latin,pt,Portuguese,1191949.0
+prs_Arab,prs,Arab,GPT-4o,39668,1.4761284560711494,other,fa,Persian,1120860.0
+quy_Latn,quy,Latn,GPT-4o,49166,1.829568712090202,Latin,qu,Quechua,24734.0
+ron_Latn,ron,Latn,GPT-4o,43866,1.6323447326312657,Latin,ro,Romanian,551061.0
+run_Latn,run,Latn,GPT-4o,47844,1.780374353440256,Latin,rn,Rundi,730.0
+rus_Cyrl,rus,Cyrl,GPT-4o,38188,1.4210545901090315,other,ru,Russian,2133009.0
+sag_Latn,sag,Latn,GPT-4o,48955,1.8217169649834406,Latin,sg,Sango,378.0
+san_Deva,san,Deva,GPT-4o,56143,2.089197335615674,other,sa,Sanskrit,12593.0
+sat_Olck,sat,Olck,GPT-4o,368158,13.699921854649649,other,sat,Santali,16717.0
+scn_Latn,scn,Latn,GPT-4o,48721,1.8130093402299705,Latin,scn,Sicilian,26376.0
+shn_Mymr,shn,Mymr,GPT-4o,213080,7.929148215681167,other,shn,Shan,57100.0
+sin_Sinh,sin,Sinh,GPT-4o,72432,2.695344769843337,other,si,Sinhala,26041.0
+slk_Latn,slk,Latn,GPT-4o,45067,1.6770364306180925,Latin,sk,Slovak,262727.0
+slv_Latn,slv,Latn,GPT-4o,40617,1.5114427120157778,Latin,sl,Slovenian,200125.0
+smo_Latn,smo,Latn,GPT-4o,51716,1.9244594946600677,Latin,sm,Samoan,1208.0
+sna_Latn,sna,Latn,GPT-4o,45703,1.7007033081531648,Latin,sn,Shona,11930.0
+snd_Arab,snd,Arab,GPT-4o,45957,1.7101551743385555,other,sd,Sindhi,23950.0
+som_Latn,som,Latn,GPT-4o,46309,1.7232538235403565,Latin,so,Somali,14198.0
+sot_Latn,sot,Latn,GPT-4o,49337,1.8359319763331226,Latin,st,Southern Sotho,2303.0
+spa_Latn,spa,Latn,GPT-4o,35415,1.317865515573252,Latin,es,Spanish,2153891.0
+srd_Latn,srd,Latn,GPT-4o,47966,1.784914226174971,Latin,sc,Sardinian,7860.0
+srp_Cyrl,srp,Cyrl,GPT-4o,47827,1.7797417482231235,other,sr,Serbian,711873.0
+ssw_Latn,ssw,Latn,GPT-4o,48556,1.8068693484166263,Latin,ss,Swati,1197.0
+sun_Latn,sun,Latn,GPT-4o,37219,1.3849960927324825,Latin,su,Sundanese,63068.0
+swe_Latn,swe,Latn,GPT-4o,36287,1.3503144420049864,Latin,sv,Swedish,2631551.0
+swh_Latn,swh,Latn,GPT-4o,39924,1.485654746399732,Latin,sw,Swahili,139470.0
+szl_Latn,szl,Latn,GPT-4o,52781,1.964090350909835,Latin,szl,Silesian,61805.0
+tam_Taml,tam,Taml,GPT-4o,53199,1.9796449968369738,other,ta,Tamil,192662.0
+tat_Cyrl,tat,Cyrl,GPT-4o,46981,1.7482603356528859,other,tt,Tatar,710326.0
+tel_Telu,tel,Telu,GPT-4o,51863,1.9299296691846834,other,te,Telugu,132021.0
+tgk_Cyrl,tgk,Cyrl,GPT-4o,50861,1.8926431734454656,other,tg,Tajik,119816.0
+tgl_Latn,tgl,Latn,GPT-4o,45545,1.6948238008409928,Latin,tl,Tagalog,50893.0
+tha_Thai,tha,Thai,GPT-4o,52781,1.964090350909835,other,th,Thai,190453.0
+tir_Ethi,tir,Ethi,GPT-4o,160330,5.9662114389908085,other,ti,Tigrinya,376.0
+tpi_Latn,tpi,Latn,GPT-4o,48170,1.7925054887805605,Latin,tpi,Tok Pisin,1418.0
+tsn_Latn,tsn,Latn,GPT-4o,51296,1.908830424589737,Latin,tn,Tswana,6133.0
+tso_Latn,tso,Latn,GPT-4o,46858,1.7436832508465747,Latin,ts,Tsonga,1329.0
+tuk_Latn,tuk,Latn,GPT-4o,44819,1.6678078368622782,Latin,tk,Turkmen,7364.0
+tum_Latn,tum,Latn,GPT-4o,56617,2.10683585755219,Latin,tum,Tumbuka,20270.0
+tur_Latn,tur,Latn,GPT-4o,38458,1.4311018494399583,Latin,tr,Turkish,712313.0
+twi_Latn,twi,Latn,GPT-4o,49890,1.8565102519257246,Latin,tw,Twi,4749.0
+uig_Arab,uig,Arab,GPT-4o,67672,2.5182153090462545,other,ug,Uyghur,9766.0
+ukr_Cyrl,ukr,Cyrl,GPT-4o,47004,1.7491162132995943,other,uk,Ukrainian,1445516.0
+urd_Arab,urd,Arab,GPT-4o,44413,1.6526997357942916,other,ur,Urdu,737180.0
+uzn_Latn,uzn,Latn,GPT-4o,47712,1.7754623599895807,Latin,uz,Uzbek,377128.0
+vec_Latn,vec,Latn,GPT-4o,41815,1.5560227737878167,Latin,vec,Venetian,69640.0
+vie_Latn,vie,Latn,GPT-4o,40030,1.4895992259889108,Latin,vi,Vietnamese,1306631.0
+war_Latn,war,Latn,GPT-4o,46226,1.7201652215978864,Latin,war,Waray,1267104.0
+wol_Latn,wol,Latn,GPT-4o,46548,1.7321475086518066,Latin,wo,Wolof,1766.0
+xho_Latn,xho,Latn,GPT-4o,43995,1.637145089867153,Latin,xh,Xhosa,2603.0
+ydd_Hebr,ydd,Hebr,GPT-4o,54391,2.024001786179437,other,yi,Yiddish,15860.0
+yor_Latn,yor,Latn,GPT-4o,58238,2.1671566256093477,Latin,yo,Yoruba,41391.0
+yue_Hant,yue,Hant,GPT-4o,37087,1.380084099281807,other,zh,Chinese,1569019.0
+zho_Hans,zho,Hans,GPT-4o,33555,1.248651062404644,other,zh,Chinese,1569019.0
+zho_Hant,zho,Hant,GPT-4o,38098,1.417705503665389,other,zh,Chinese,1569019.0
+zsm_Latn,zsm,Latn,GPT-4o,34960,1.3009340229970603,Latin,ms,Malay,445826.0
+zul_Latn,zul,Latn,GPT-4o,46239,1.7206489785286347,Latin,zu,Zulu,13114.0
+ace_Arab,ace,Arab,Qwen 2.5,73153,2.6484558850150246,other,ace,Acehnese,13086.0
+ace_Latn,ace,Latn,Qwen 2.5,54265,1.964628362477825,Latin,ace,Acehnese,13086.0
+acm_Arab,acm,Arab,Qwen 2.5,44705,1.6185148980847905,other,ar,Arabic,1341488.0
+acq_Arab,acq,Arab,Qwen 2.5,45025,1.6301002860142646,other,ar,Arabic,1341488.0
+aeb_Arab,aeb,Arab,Qwen 2.5,45556,1.6493247891097353,other,ar,Arabic,1341488.0
+afr_Latn,afr,Latn,Qwen 2.5,46306,1.6764780420694398,Latin,af,Afrikaans,147966.0
+ajp_Arab,ajp,Arab,Qwen 2.5,42763,1.5482060750877955,other,ar,Arabic,1341488.0
+als_Latn,als,Latn,Qwen 2.5,61470,2.2254806125773867,Latin,als,Alemannic,31885.0
+amh_Ethi,amh,Ethi,Qwen 2.5,111737,4.045364034611347,other,am,Amharic,15752.0
+apc_Arab,apc,Arab,Qwen 2.5,43513,1.5753593280475,other,ar,Arabic,1341488.0
+arb_Arab,arb,Arab,Qwen 2.5,44991,1.6288693385467579,other,ar,Arabic,1341488.0
+arb_Latn,arb,Latn,Qwen 2.5,66728,2.4158430179935557,Latin,ar,Arabic,1341488.0
+ars_Arab,ars,Arab,Qwen 2.5,45098,1.6327432026356758,other,ar,Arabic,1341488.0
+ary_Arab,ary,Arab,Qwen 2.5,46801,1.694399189022845,other,ary,Moroccan Arabic,21274.0
+arz_Arab,arz,Arab,Qwen 2.5,45134,1.6340465587777415,other,arz,Egyptian Arabic,1634282.0
+asm_Beng,asm,Beng,Qwen 2.5,148770,5.386119257086999,other,as,Assamese,26844.0
+ast_Latn,ast,Latn,Qwen 2.5,43342,1.5691683863726875,Latin,ast,Asturian,141795.0
+awa_Deva,awa,Deva,Qwen 2.5,118910,4.305057745917961,other,awa,Awadhi,3023.0
+ayr_Latn,ayr,Latn,Qwen 2.5,59447,2.152239238260744,Latin,ay,Aymara,5306.0
+azb_Arab,azb,Arab,Qwen 2.5,71915,2.6036349154628726,other,azb,South Azerbaijani,244984.0
+azj_Latn,azj,Latn,Qwen 2.5,68846,2.4925238043517615,Latin,az,Azerbaijani,219837.0
+bak_Cyrl,bak,Cyrl,Qwen 2.5,86256,3.1228413163897035,other,ba,Bashkir,64321.0
+bam_Latn,bam,Latn,Qwen 2.5,58857,2.130878679265776,Latin,bm,Bambara,931.0
+ban_Latn,ban,Latn,Qwen 2.5,49094,1.7774157344049817,Latin,ban,Balinese,39645.0
+bel_Cyrl,bel,Cyrl,Qwen 2.5,82080,2.9716520039100685,other,be,Belarusian,277874.0
+ben_Beng,ben,Beng,Qwen 2.5,138814,5.025668875131241,other,bn,Bangla,193524.0
+bjn_Arab,bjn,Arab,Qwen 2.5,71865,2.601824698598892,other,bjn,Banjar,12564.0
+bjn_Latn,bjn,Latn,Qwen 2.5,46919,1.6986713008218384,Latin,bjn,Banjar,12564.0
+bod_Tibt,bod,Tibt,Qwen 2.5,199659,7.228521776908874,other,bo,Tibetan,8114.0
+bos_Latn,bos,Latn,Qwen 2.5,51269,1.856160167988125,Latin,bs,Bosnian,99218.0
+bug_Latn,bug,Latn,Qwen 2.5,53775,1.9468882372108178,Latin,bug,Buginese,15974.0
+bul_Cyrl,bul,Cyrl,Qwen 2.5,60894,2.2046269143043338,other,bg,Bulgarian,313459.0
+cat_Latn,cat,Latn,Qwen 2.5,46610,1.6874841606024402,Latin,ca,Catalan,809468.0
+ceb_Latn,ceb,Latn,Qwen 2.5,52906,1.9154266681148402,Latin,ceb,Cebuano,6116380.0
+ces_Latn,ces,Latn,Qwen 2.5,57048,2.0653850331269688,Latin,cs,Czech,603661.0
+ckb_Arab,ckb,Arab,Qwen 2.5,95277,3.44944064298903,other,ckb,Central Kurdish,85516.0
+crh_Latn,crh,Latn,Qwen 2.5,53749,1.9459469244415482,Latin,crh,Crimean Tatar,29955.0
+cym_Latn,cym,Latn,Qwen 2.5,58281,2.1100249809927227,Latin,cy,Welsh,284935.0
+dan_Latn,dan,Latn,Qwen 2.5,44657,1.6167770898953695,Latin,da,Danish,317056.0
+deu_Latn,deu,Latn,Qwen 2.5,43058,1.5588863545852794,Latin,de,German,3169348.0
+dik_Latn,dik,Latn,Qwen 2.5,55454,2.0076753195032766,Latin,din,Dinka,340.0
+dzo_Tibt,dzo,Tibt,Qwen 2.5,221793,8.029868578255675,other,dz,Dzongkha,386.0
+ell_Grek,ell,Grek,Qwen 2.5,135542,4.90720828355237,other,el,Greek,275759.0
+eng_Latn,eng,Latn,Qwen 2.5,27621,1.0,Latin,en,English,7273420.0
+epo_Latn,epo,Latn,Qwen 2.5,49543,1.7936714818435249,Latin,eo,Esperanto,391492.0
+est_Latn,est,Latn,Qwen 2.5,51199,1.8536258643785526,Latin,et,Estonian,263347.0
+eus_Latn,eus,Latn,Qwen 2.5,51554,1.8664784041128126,Latin,eu,Basque,504105.0
+ewe_Latn,ewe,Latn,Qwen 2.5,64728,2.3434343434343434,Latin,ee,Ewe,1481.0
+fao_Latn,fao,Latn,Qwen 2.5,56622,2.0499619854458566,Latin,fo,Faroese,14223.0
+fij_Latn,fij,Latn,Qwen 2.5,59136,2.140979689366786,Latin,fj,Fijian,1729.0
+fin_Latn,fin,Latn,Qwen 2.5,54554,1.975091415951631,Latin,fi,Finnish,629554.0
+fon_Latn,fon,Latn,Qwen 2.5,79170,2.866297382426415,Latin,fon,Fon,5652.0
+fra_Latn,fra,Latn,Qwen 2.5,43694,1.5819123130951087,Latin,fr,French,2792570.0
+fur_Latn,fur,Latn,Qwen 2.5,50634,1.833170413815575,Latin,fur,Friulian,6086.0
+fuv_Latn,fuv,Latn,Qwen 2.5,48352,1.750552116143514,Latin,ff,Fula,22896.0
+gaz_Latn,gaz,Latn,Qwen 2.5,63310,2.292096593171862,Latin,om,Oromo,1973.0
+gla_Latn,gla,Latn,Qwen 2.5,65672,2.3776112378262915,Latin,gd,Scottish Gaelic,15957.0
+gle_Latn,gle,Latn,Qwen 2.5,62983,2.2802577748814308,Latin,ga,Irish,64691.0
+glg_Latn,glg,Latn,Qwen 2.5,42627,1.543282285217769,Latin,gl,Galician,250296.0
+grn_Latn,grn,Latn,Qwen 2.5,57620,2.0860939140509034,Latin,gn,Guarani,6039.0
+guj_Gujr,guj,Gujr,Qwen 2.5,186119,6.738315050143007,other,gu,Gujarati,30945.0
+hat_Latn,hat,Latn,Qwen 2.5,47482,1.7190543427102567,Latin,ht,Haitian Creole,72154.0
+hau_Latn,hau,Latn,Qwen 2.5,53698,1.9441005032402883,Latin,ha,Hausa,122341.0
+heb_Hebr,heb,Hebr,Qwen 2.5,40708,1.473806161978205,other,he,Hebrew,410181.0
+hin_Deva,hin,Deva,Qwen 2.5,121973,4.415951631005394,other,hi,Hindi,172543.0
+hrv_Latn,hrv,Latn,Qwen 2.5,50448,1.8264364070815684,Latin,hr,Croatian,237097.0
+hun_Latn,hun,Latn,Qwen 2.5,58583,2.120958690851164,Latin,hu,Hungarian,577238.0
+hye_Armn,hye,Armn,Qwen 2.5,145665,5.273704789833822,other,hy,Armenian,333734.0
+ibo_Latn,ibo,Latn,Qwen 2.5,65847,2.3839469968502227,Latin,ig,Igbo,49343.0
+ilo_Latn,ilo,Latn,Qwen 2.5,56130,2.0321494515042904,Latin,ilo,Iloko,15528.0
+ind_Latn,ind,Latn,Qwen 2.5,42604,1.5424495854603382,Latin,id,Indonesian,806703.0
+isl_Latn,isl,Latn,Qwen 2.5,57919,2.0969190108975053,Latin,is,Icelandic,60663.0
+ita_Latn,ita,Latn,Qwen 2.5,44905,1.6257557655407118,Latin,it,Italian,1998904.0
+jav_Latn,jav,Latn,Qwen 2.5,47414,1.7165924477752434,Latin,jv,Javanese,75687.0
+jpn_Jpan,jpn,Jpan,Qwen 2.5,38743,1.402664639223779,other,ja,Japanese,1531143.0
+kab_Latn,kab,Latn,Qwen 2.5,58911,2.132833713478875,Latin,kab,Kabyle,7214.0
+kan_Knda,kan,Knda,Qwen 2.5,191209,6.922595126896202,other,kn,Kannada,35395.0
+kas_Arab,kas,Arab,Qwen 2.5,95800,3.468375511386264,other,ks,Kashmiri,12003.0
+kas_Deva,kas,Deva,Qwen 2.5,120702,4.369935918323015,other,ks,Kashmiri,12003.0
+kat_Geor,kat,Geor,Qwen 2.5,143339,5.189493501321459,other,ka,Georgian,202549.0
+kaz_Cyrl,kaz,Cyrl,Qwen 2.5,83173,3.011223344556678,other,kk,Kazakh,246600.0
+kbp_Latn,kbp,Latn,Qwen 2.5,91721,3.3206980196227507,Latin,kbp,Kabiye,1716.0
+khk_Cyrl,khk,Cyrl,Qwen 2.5,85074,3.080047789725209,other,mn,Mongolian,28966.0
+khm_Khmr,khm,Khmr,Qwen 2.5,178697,6.469606458853771,other,km,Khmer,13155.0
+kik_Latn,kik,Latn,Qwen 2.5,72702,2.6321277289019225,Latin,ki,Kikuyu,3066.0
+kin_Latn,kin,Latn,Qwen 2.5,58263,2.10937330292169,Latin,rw,Kinyarwanda,11410.0
+kir_Cyrl,kir,Cyrl,Qwen 2.5,76012,2.7519640852974185,other,ky,Kyrgyz,77821.0
+kmr_Latn,kmr,Latn,Qwen 2.5,59687,2.160928279207849,Latin,ku,Kurdish,92463.0
+knc_Arab,knc,Arab,Qwen 2.5,86976,3.14890843923102,other,knc,Central Kanuri,2170.0
+knc_Latn,knc,Latn,Qwen 2.5,59738,2.162774700409109,Latin,knc,Central Kanuri,2170.0
+kon_Latn,kon,Latn,Qwen 2.5,54553,1.9750552116143514,Latin,kg,Kongo,2160.0
+kor_Hang,kor,Hang,Qwen 2.5,45020,1.6299192643278664,other,ko,Korean,775893.0
+lao_Laoo,lao,Laoo,Qwen 2.5,157232,5.692480359147026,other,lo,Lao,5679.0
+lij_Latn,lij,Latn,Qwen 2.5,53945,1.9530429745483509,Latin,lij,Ligurian,11691.0
+lim_Latn,lim,Latn,Qwen 2.5,49586,1.795228268346548,Latin,li,Limburgish,15224.0
+lin_Latn,lin,Latn,Qwen 2.5,51284,1.856703233047319,Latin,ln,Lingala,5386.0
+lit_Latn,lit,Latn,Qwen 2.5,56386,2.0414177618478693,Latin,lt,Lithuanian,227411.0
+lmo_Latn,lmo,Latn,Qwen 2.5,55362,2.004344520473553,Latin,lmo,Lombard,80513.0
+ltg_Latn,ltg,Latn,Qwen 2.5,59087,2.1392056768400853,Latin,ltg,Latgalian,1164.0
+ltz_Latn,ltz,Latn,Qwen 2.5,54180,1.9615509938090583,Latin,lb,Luxembourgish,68332.0
+lug_Latn,lug,Latn,Qwen 2.5,53700,1.9441729119148474,Latin,lg,Ganda,6222.0
+lvs_Latn,lvs,Latn,Qwen 2.5,62914,2.277759675609138,Latin,lv,Latvian,147428.0
+mag_Deva,mag,Deva,Qwen 2.5,115738,4.190217588067051,other,mag,Magahi,3833.0
+mai_Deva,mai,Deva,Qwen 2.5,121143,4.385902031063321,other,mai,Maithili,14365.0
+mal_Mlym,mal,Mlym,Qwen 2.5,199583,7.225770247275624,other,ml,Malayalam,89545.0
+mar_Deva,mar,Deva,Qwen 2.5,127661,4.621881901451794,other,mr,Marathi,104598.0
+min_Arab,min,Arab,Qwen 2.5,76808,2.780782737771985,other,min,Minangkabau,230224.0
+min_Latn,min,Latn,Qwen 2.5,48801,1.7668078635820572,Latin,min,Minangkabau,230224.0
+mkd_Cyrl,mkd,Cyrl,Qwen 2.5,62725,2.2709170558632925,other,mk,Macedonian,167338.0
+mlt_Latn,mlt,Latn,Qwen 2.5,61893,2.2407950472466602,Latin,mt,Maltese,8119.0
+mni_Beng,mni,Beng,Qwen 2.5,154895,5.607870822924586,other,mni,Manipuri,10534.0
+mos_Latn,mos,Latn,Qwen 2.5,56326,2.039245501611093,Latin,mos,Mossi,1329.0
+mri_Latn,mri,Latn,Qwen 2.5,64568,2.3376416494696066,Latin,mi,Māori,8070.0
+mya_Mymr,mya,Mymr,Qwen 2.5,246611,8.928387820860939,other,my,Burmese,113665.0
+nld_Latn,nld,Latn,Qwen 2.5,43937,1.590709967054053,Latin,nl,Dutch,2233502.0
+nno_Latn,nno,Latn,Qwen 2.5,45030,1.6302813077006626,Latin,nn,Norwegian Nynorsk,181608.0
+nob_Latn,nob,Latn,Qwen 2.5,42885,1.5526230042359075,Latin,no,Norwegian,696793.0
+npi_Deva,npi,Deva,Qwen 2.5,121958,4.4154085659462,other,ne,Nepali,30133.0
+nso_Latn,nso,Latn,Qwen 2.5,59818,2.1656710473914775,Latin,nso,Northern Sotho,9139.0
+nya_Latn,nya,Latn,Qwen 2.5,56994,2.06342999891387,Latin,ny,Nyanja,1168.0
+oci_Latn,oci,Latn,Qwen 2.5,50028,1.8112305854241337,Latin,oc,Occitan,91092.0
+ory_Orya,ory,Orya,Qwen 2.5,267893,9.698888526845517,other,or,Odia,21328.0
+pag_Latn,pag,Latn,Qwen 2.5,42685,1.5453821367799863,Latin,pag,Pangasinan,2654.0
+pan_Guru,pan,Guru,Qwen 2.5,200987,7.276601136816191,other,pa,Punjabi,59763.0
+pap_Latn,pap,Latn,Qwen 2.5,47770,1.7294811918467832,Latin,pap,Papiamento,5861.0
+pbt_Arab,pbt,Arab,Qwen 2.5,77308,2.798884906411788,other,ps,Pashto,21384.0
+pes_Arab,pes,Arab,Qwen 2.5,71183,2.5771333405742007,other,fa,Persian,1120860.0
+plt_Latn,plt,Latn,Qwen 2.5,61500,2.226566742695775,Latin,mg,Malagasy,104535.0
+pol_Latn,pol,Latn,Qwen 2.5,48748,1.764889033706238,Latin,pl,Polish,1716686.0
+por_Latn,por,Latn,Qwen 2.5,40118,1.4524456029832373,Latin,pt,Portuguese,1191949.0
+prs_Arab,prs,Arab,Qwen 2.5,68591,2.483291698345462,other,fa,Persian,1120860.0
+quy_Latn,quy,Latn,Qwen 2.5,56974,2.0627059121682776,Latin,qu,Quechua,24734.0
+ron_Latn,ron,Latn,Qwen 2.5,51388,1.8604684841243981,Latin,ro,Romanian,551061.0
+run_Latn,run,Latn,Qwen 2.5,58512,2.118388182904312,Latin,rn,Rundi,730.0
+rus_Cyrl,rus,Cyrl,Qwen 2.5,48471,1.7548604322797872,other,ru,Russian,2133009.0
+sag_Latn,sag,Latn,Qwen 2.5,56417,2.042540096303537,Latin,sg,Sango,378.0
+san_Deva,san,Deva,Qwen 2.5,124603,4.511169038050759,other,sa,Sanskrit,12593.0
+sat_Olck,sat,Olck,Qwen 2.5,246373,8.919771188588394,other,sat,Santali,16717.0
+scn_Latn,scn,Latn,Qwen 2.5,53809,1.9481191846783246,Latin,scn,Sicilian,26376.0
+shn_Mymr,shn,Mymr,Qwen 2.5,288136,10.431772926396583,other,shn,Shan,57100.0
+sin_Sinh,sin,Sinh,Qwen 2.5,189956,6.877231092284855,other,si,Sinhala,26041.0
+slk_Latn,slk,Latn,Qwen 2.5,57272,2.0734948046776003,Latin,sk,Slovak,262727.0
+slv_Latn,slv,Latn,Qwen 2.5,51558,1.8666232214619312,Latin,sl,Slovenian,200125.0
+smo_Latn,smo,Latn,Qwen 2.5,62134,2.249520292531045,Latin,sm,Samoan,1208.0
+sna_Latn,sna,Latn,Qwen 2.5,58372,2.1133195756851673,Latin,sn,Shona,11930.0
+snd_Arab,snd,Arab,Qwen 2.5,78582,2.845009232106006,other,sd,Sindhi,23950.0
+som_Latn,som,Latn,Qwen 2.5,60367,2.185547228557981,Latin,so,Somali,14198.0
+sot_Latn,sot,Latn,Qwen 2.5,60601,2.194019043481409,Latin,st,Southern Sotho,2303.0
+spa_Latn,spa,Latn,Qwen 2.5,42051,1.522428586944716,Latin,es,Spanish,2153891.0
+srd_Latn,srd,Latn,Qwen 2.5,54307,1.9661489446435683,Latin,sc,Sardinian,7860.0
+srp_Cyrl,srp,Cyrl,Qwen 2.5,64433,2.33275406393686,other,sr,Serbian,711873.0
+ssw_Latn,ssw,Latn,Qwen 2.5,59273,2.1459396835740923,Latin,ss,Swati,1197.0
+sun_Latn,sun,Latn,Qwen 2.5,49722,1.8001520582165744,Latin,su,Sundanese,63068.0
+swe_Latn,swe,Latn,Qwen 2.5,43240,1.5654755439701675,Latin,sv,Swedish,2631551.0
+swh_Latn,swh,Latn,Qwen 2.5,53483,1.9363165707251728,Latin,sw,Swahili,139470.0
+szl_Latn,szl,Latn,Qwen 2.5,57822,2.0934071901813835,Latin,szl,Silesian,61805.0
+tam_Taml,tam,Taml,Qwen 2.5,168828,6.112305854241338,other,ta,Tamil,192662.0
+tat_Cyrl,tat,Cyrl,Qwen 2.5,79231,2.8685058470004705,other,tt,Tatar,710326.0
+tel_Telu,tel,Telu,Qwen 2.5,193195,6.9944969407335,other,te,Telugu,132021.0
+tgk_Cyrl,tgk,Cyrl,Qwen 2.5,80002,2.896419391043047,other,tg,Tajik,119816.0
+tgl_Latn,tgl,Latn,Qwen 2.5,56462,2.0441692914811194,Latin,tl,Tagalog,50893.0
+tha_Thai,tha,Thai,Qwen 2.5,70455,2.5507765830346476,other,th,Thai,190453.0
+tir_Ethi,tir,Ethi,Qwen 2.5,114714,4.153144346692733,other,ti,Tigrinya,376.0
+tpi_Latn,tpi,Latn,Qwen 2.5,55938,2.0251982187466058,Latin,tpi,Tok Pisin,1418.0
+tsn_Latn,tsn,Latn,Qwen 2.5,61982,2.244017233264545,Latin,tn,Tswana,6133.0
+tso_Latn,tso,Latn,Qwen 2.5,61776,2.236559139784946,Latin,ts,Tsonga,1329.0
+tuk_Latn,tuk,Latn,Qwen 2.5,60697,2.197494659860251,Latin,tk,Turkmen,7364.0
+tum_Latn,tum,Latn,Qwen 2.5,69475,2.5152963325006334,Latin,tum,Tumbuka,20270.0
+tur_Latn,tur,Latn,Qwen 2.5,44863,1.6242351833749684,Latin,tr,Turkish,712313.0
+twi_Latn,twi,Latn,Qwen 2.5,59167,2.1421020238224537,Latin,tw,Twi,4749.0
+uig_Arab,uig,Arab,Qwen 2.5,102360,3.70587596394048,other,ug,Uyghur,9766.0
+ukr_Cyrl,ukr,Cyrl,Qwen 2.5,69041,2.4995836501212847,other,uk,Ukrainian,1445516.0
+urd_Arab,urd,Arab,Qwen 2.5,86962,3.1484015785091053,other,ur,Urdu,737180.0
+uzn_Latn,uzn,Latn,Qwen 2.5,59272,2.1459034792368126,Latin,uz,Uzbek,377128.0
+vec_Latn,vec,Latn,Qwen 2.5,46443,1.681438036276746,Latin,vec,Venetian,69640.0
+vie_Latn,vie,Latn,Qwen 2.5,39643,1.4352485427754245,Latin,vi,Vietnamese,1306631.0
+war_Latn,war,Latn,Qwen 2.5,53564,1.939249122044821,Latin,war,Waray,1267104.0
+wol_Latn,wol,Latn,Qwen 2.5,52687,1.9074979182506064,Latin,wo,Wolof,1766.0
+xho_Latn,xho,Latn,Qwen 2.5,56173,2.0337062380073134,Latin,xh,Xhosa,2603.0
+ydd_Hebr,ydd,Hebr,Qwen 2.5,75880,2.747185112776511,other,yi,Yiddish,15860.0
+yor_Latn,yor,Latn,Qwen 2.5,74226,2.6873031389160422,Latin,yo,Yoruba,41391.0
+yue_Hant,yue,Hant,Qwen 2.5,30647,1.1095543246080881,other,zh,Chinese,1569019.0
+zho_Hans,zho,Hans,Qwen 2.5,27704,1.0030049599942072,other,zh,Chinese,1569019.0
+zho_Hant,zho,Hant,Qwen 2.5,31652,1.1459396835740923,other,zh,Chinese,1569019.0
+zsm_Latn,zsm,Latn,Qwen 2.5,44417,1.608088048948264,Latin,ms,Malay,445826.0
+zul_Latn,zul,Latn,Qwen 2.5,60431,2.187864306143876,Latin,zu,Zulu,13114.0
+ace_Arab,ace,Arab,Mistral 7B,122970,4.099409940994099,other,ace,Acehnese,13086.0
+ace_Latn,ace,Latn,Mistral 7B,60033,2.0013001300130013,Latin,ace,Acehnese,13086.0
+acm_Arab,acm,Arab,Mistral 7B,101598,3.386938693869387,other,ar,Arabic,1341488.0
+acq_Arab,acq,Arab,Mistral 7B,103016,3.4342100876754342,other,ar,Arabic,1341488.0
+aeb_Arab,aeb,Arab,Mistral 7B,100622,3.3544021068773544,other,ar,Arabic,1341488.0
+afr_Latn,afr,Latn,Mistral 7B,49313,1.643931059772644,Latin,af,Afrikaans,147966.0
+ajp_Arab,ajp,Arab,Mistral 7B,97433,3.248091475814248,other,ar,Arabic,1341488.0
+als_Latn,als,Latn,Mistral 7B,71029,2.367870120345368,Latin,als,Alemannic,31885.0
+amh_Ethi,amh,Ethi,Mistral 7B,193315,6.444477781111445,other,am,Amharic,15752.0
+apc_Arab,apc,Arab,Mistral 7B,96744,3.2251225122512253,other,ar,Arabic,1341488.0
+arb_Arab,arb,Arab,Mistral 7B,104155,3.472180551388472,other,ar,Arabic,1341488.0
+arb_Latn,arb,Latn,Mistral 7B,72155,2.4054072073874053,Latin,ar,Arabic,1341488.0
+ars_Arab,ars,Arab,Mistral 7B,104290,3.4766810014334766,other,ar,Arabic,1341488.0
+ary_Arab,ary,Arab,Mistral 7B,102235,3.4081741507484082,other,ary,Moroccan Arabic,21274.0
+arz_Arab,arz,Arab,Mistral 7B,102328,3.411274460779411,other,arz,Egyptian Arabic,1634282.0
+asm_Beng,asm,Beng,Mistral 7B,170268,5.676167616761676,other,as,Assamese,26844.0
+ast_Latn,ast,Latn,Mistral 7B,47390,1.5798246491315797,Latin,ast,Asturian,141795.0
+awa_Deva,awa,Deva,Mistral 7B,133203,4.44054405440544,other,awa,Awadhi,3023.0
+ayr_Latn,ayr,Latn,Mistral 7B,63802,2.126946027936127,Latin,ay,Aymara,5306.0
+azb_Arab,azb,Arab,Mistral 7B,115811,3.860752741940861,other,azb,South Azerbaijani,244984.0
+azj_Latn,azj,Latn,Mistral 7B,81831,2.727972797279728,Latin,az,Azerbaijani,219837.0
+bak_Cyrl,bak,Cyrl,Mistral 7B,92675,3.0894756142280895,other,ba,Bashkir,64321.0
+bam_Latn,bam,Latn,Mistral 7B,62352,2.0786078607860787,Latin,bm,Bambara,931.0
+ban_Latn,ban,Latn,Mistral 7B,55318,1.844117745107844,Latin,ban,Balinese,39645.0
+bel_Cyrl,bel,Cyrl,Mistral 7B,77297,2.5768243491015768,other,be,Belarusian,277874.0
+ben_Beng,ben,Beng,Mistral 7B,146968,4.899423275660899,other,bn,Bangla,193524.0
+bjn_Arab,bjn,Arab,Mistral 7B,128955,4.298929892989299,other,bjn,Banjar,12564.0
+bjn_Latn,bjn,Latn,Mistral 7B,54992,1.8332499916658334,Latin,bjn,Banjar,12564.0
+bod_Tibt,bod,Tibt,Mistral 7B,214113,7.137813781378138,other,bo,Tibetan,8114.0
+bos_Latn,bos,Latn,Mistral 7B,54478,1.8161149448278162,Latin,bs,Bosnian,99218.0
+bug_Latn,bug,Latn,Mistral 7B,58388,1.9464613127979464,Latin,bug,Buginese,15974.0
+bul_Cyrl,bul,Cyrl,Mistral 7B,57753,1.9252925292529253,other,bg,Bulgarian,313459.0
+cat_Latn,cat,Latn,Mistral 7B,48598,1.6200953428676201,Latin,ca,Catalan,809468.0
+ceb_Latn,ceb,Latn,Mistral 7B,61840,2.0615394872820616,Latin,ceb,Cebuano,6116380.0
+ces_Latn,ces,Latn,Mistral 7B,55898,1.8634530119678634,Latin,cs,Czech,603661.0
+ckb_Arab,ckb,Arab,Mistral 7B,130178,4.33970063673034,other,ckb,Central Kurdish,85516.0
+crh_Latn,crh,Latn,Mistral 7B,67107,2.237123712371237,Latin,crh,Crimean Tatar,29955.0
+cym_Latn,cym,Latn,Mistral 7B,65512,2.183951728506184,Latin,cy,Welsh,284935.0
+dan_Latn,dan,Latn,Mistral 7B,49048,1.6350968430176351,Latin,da,Danish,317056.0
+deu_Latn,deu,Latn,Mistral 7B,47442,1.5815581558155816,Latin,de,German,3169348.0
+dik_Latn,dik,Latn,Mistral 7B,58836,1.9613961396139614,Latin,din,Dinka,340.0
+dzo_Tibt,dzo,Tibt,Mistral 7B,233598,7.787378737873787,other,dz,Dzongkha,386.0
+ell_Grek,ell,Grek,Mistral 7B,157512,5.2509250925092505,other,el,Greek,275759.0
+eng_Latn,eng,Latn,Mistral 7B,29997,1.0,Latin,en,English,7273420.0
+epo_Latn,epo,Latn,Mistral 7B,53162,1.7722438910557723,Latin,eo,Esperanto,391492.0
+est_Latn,est,Latn,Mistral 7B,55275,1.8426842684268427,Latin,et,Estonian,263347.0
+eus_Latn,eus,Latn,Mistral 7B,56699,1.8901556822348902,Latin,eu,Basque,504105.0
+ewe_Latn,ewe,Latn,Mistral 7B,70535,2.3514018068473512,Latin,ee,Ewe,1481.0
+fao_Latn,fao,Latn,Mistral 7B,60977,2.032769943661033,Latin,fo,Faroese,14223.0
+fij_Latn,fij,Latn,Mistral 7B,63427,2.1144447778111144,Latin,fj,Fijian,1729.0
+fin_Latn,fin,Latn,Mistral 7B,60368,2.0124679134580123,Latin,fi,Finnish,629554.0
+fon_Latn,fon,Latn,Mistral 7B,88680,2.9562956295629563,Latin,fon,Fon,5652.0
+fra_Latn,fra,Latn,Mistral 7B,47995,1.5999933326666,Latin,fr,French,2792570.0
+fur_Latn,fur,Latn,Mistral 7B,53680,1.7895122845617895,Latin,fur,Friulian,6086.0
+fuv_Latn,fuv,Latn,Mistral 7B,54141,1.804880488048805,Latin,ff,Fula,22896.0
+gaz_Latn,gaz,Latn,Mistral 7B,68475,2.2827282728272826,Latin,om,Oromo,1973.0
+gla_Latn,gla,Latn,Mistral 7B,72475,2.416074940827416,Latin,gd,Scottish Gaelic,15957.0
+gle_Latn,gle,Latn,Mistral 7B,68653,2.2886621995532885,Latin,ga,Irish,64691.0
+glg_Latn,glg,Latn,Mistral 7B,47706,1.5903590359035904,Latin,gl,Galician,250296.0
+grn_Latn,grn,Latn,Mistral 7B,61939,2.064839817315065,Latin,gn,Guarani,6039.0
+guj_Gujr,guj,Gujr,Mistral 7B,259006,8.634396773010634,other,gu,Gujarati,30945.0
+hat_Latn,hat,Latn,Mistral 7B,50019,1.6674667466746675,Latin,ht,Haitian Creole,72154.0
+hau_Latn,hau,Latn,Mistral 7B,58870,1.9625295862919625,Latin,ha,Hausa,122341.0
+heb_Hebr,heb,Hebr,Mistral 7B,102260,3.409007567423409,other,he,Hebrew,410181.0
+hin_Deva,hin,Deva,Mistral 7B,136616,4.554322098876554,other,hi,Hindi,172543.0
+hrv_Latn,hrv,Latn,Mistral 7B,53532,1.7845784578457846,Latin,hr,Croatian,237097.0
+hun_Latn,hun,Latn,Mistral 7B,60155,2.0053672033870056,Latin,hu,Hungarian,577238.0
+hye_Armn,hye,Armn,Mistral 7B,159119,5.304497116378305,other,hy,Armenian,333734.0
+ibo_Latn,ibo,Latn,Mistral 7B,71604,2.387038703870387,Latin,ig,Igbo,49343.0
+ilo_Latn,ilo,Latn,Mistral 7B,63088,2.1031436476981034,Latin,ilo,Iloko,15528.0
+ind_Latn,ind,Latn,Mistral 7B,55266,1.8423842384238425,Latin,id,Indonesian,806703.0
+isl_Latn,isl,Latn,Mistral 7B,62770,2.0925425875920927,Latin,is,Icelandic,60663.0
+ita_Latn,ita,Latn,Mistral 7B,48416,1.614028069473614,Latin,it,Italian,1998904.0
+jav_Latn,jav,Latn,Mistral 7B,53469,1.7824782478247825,Latin,jv,Javanese,75687.0
+jpn_Jpan,jpn,Jpan,Mistral 7B,64264,2.1423475680901425,other,ja,Japanese,1531143.0
+kab_Latn,kab,Latn,Mistral 7B,62762,2.092275894256092,Latin,kab,Kabyle,7214.0
+kan_Knda,kan,Knda,Mistral 7B,188067,6.269526952695269,other,kn,Kannada,35395.0
+kas_Arab,kas,Arab,Mistral 7B,132608,4.420708737540421,other,ks,Kashmiri,12003.0
+kas_Deva,kas,Deva,Mistral 7B,134030,4.468113478014468,other,ks,Kashmiri,12003.0
+kat_Geor,kat,Geor,Mistral 7B,145230,4.841484148414842,other,ka,Georgian,202549.0
+kaz_Cyrl,kaz,Cyrl,Mistral 7B,80559,2.6855685568556855,other,kk,Kazakh,246600.0
+kbp_Latn,kbp,Latn,Mistral 7B,107468,3.5826249291595826,Latin,kbp,Kabiye,1716.0
+khk_Cyrl,khk,Cyrl,Mistral 7B,89263,2.975730906423976,other,mn,Mongolian,28966.0
+khm_Khmr,khm,Khmr,Mistral 7B,184000,6.133946728006134,other,km,Khmer,13155.0
+kik_Latn,kik,Latn,Mistral 7B,78139,2.604893822715605,Latin,ki,Kikuyu,3066.0
+kin_Latn,kin,Latn,Mistral 7B,63830,2.127879454612128,Latin,rw,Kinyarwanda,11410.0
+kir_Cyrl,kir,Cyrl,Mistral 7B,78828,2.627862786278628,other,ky,Kyrgyz,77821.0
+kmr_Latn,kmr,Latn,Mistral 7B,64886,2.163082974964163,Latin,ku,Kurdish,92463.0
+knc_Arab,knc,Arab,Mistral 7B,117757,3.9256258959229258,other,knc,Central Kanuri,2170.0
+knc_Latn,knc,Latn,Mistral 7B,63532,2.117945127846118,Latin,knc,Central Kanuri,2170.0
+kon_Latn,kon,Latn,Mistral 7B,60576,2.0194019401940193,Latin,kg,Kongo,2160.0
+kor_Hang,kor,Hang,Mistral 7B,73541,2.4516118278494514,other,ko,Korean,775893.0
+lao_Laoo,lao,Laoo,Mistral 7B,320612,10.688135480214688,other,lo,Lao,5679.0
+lij_Latn,lij,Latn,Mistral 7B,58688,1.9564623128979564,Latin,lij,Ligurian,11691.0
+lim_Latn,lim,Latn,Mistral 7B,52930,1.7645097843117645,Latin,li,Limburgish,15224.0
+lin_Latn,lin,Latn,Mistral 7B,56094,1.86998699869987,Latin,ln,Lingala,5386.0
+lit_Latn,lit,Latn,Mistral 7B,59663,1.988965563222989,Latin,lt,Lithuanian,227411.0
+lmo_Latn,lmo,Latn,Mistral 7B,58953,1.9652965296529652,Latin,lmo,Lombard,80513.0
+ltg_Latn,ltg,Latn,Mistral 7B,62536,2.0847418075140847,Latin,ltg,Latgalian,1164.0
+ltz_Latn,ltz,Latn,Mistral 7B,58116,1.9373937393739373,Latin,lb,Luxembourgish,68332.0
+lug_Latn,lug,Latn,Mistral 7B,59282,1.9762642930959762,Latin,lg,Ganda,6222.0
+lvs_Latn,lvs,Latn,Mistral 7B,65895,2.196719671967197,Latin,lv,Latvian,147428.0
+mag_Deva,mag,Deva,Mistral 7B,131763,4.392539253925393,other,mag,Magahi,3833.0
+mai_Deva,mai,Deva,Mistral 7B,138092,4.603527019368603,other,mai,Maithili,14365.0
+mal_Mlym,mal,Mlym,Mistral 7B,324636,10.822282228222821,other,ml,Malayalam,89545.0
+mar_Deva,mar,Deva,Mistral 7B,140006,4.667333400006667,other,mr,Marathi,104598.0
+min_Arab,min,Arab,Mistral 7B,133058,4.435710237690436,other,min,Minangkabau,230224.0
+min_Latn,min,Latn,Mistral 7B,55688,1.8564523118978564,Latin,min,Minangkabau,230224.0
+mkd_Cyrl,mkd,Cyrl,Mistral 7B,59532,1.9845984598459847,other,mk,Macedonian,167338.0
+mlt_Latn,mlt,Latn,Mistral 7B,68795,2.2933960062672933,Latin,mt,Maltese,8119.0
+mni_Beng,mni,Beng,Mistral 7B,160574,5.353001966863353,other,mni,Manipuri,10534.0
+mos_Latn,mos,Latn,Mistral 7B,62172,2.072607260726073,Latin,mos,Mossi,1329.0
+mri_Latn,mri,Latn,Mistral 7B,68807,2.293796046271294,Latin,mi,Māori,8070.0
+mya_Mymr,mya,Mymr,Mistral 7B,245159,8.172783945061173,other,my,Burmese,113665.0
+nld_Latn,nld,Latn,Mistral 7B,47894,1.5966263292995966,Latin,nl,Dutch,2233502.0
+nno_Latn,nno,Latn,Mistral 7B,48951,1.631863186318632,Latin,nn,Norwegian Nynorsk,181608.0
+nob_Latn,nob,Latn,Mistral 7B,47576,1.586025269193586,Latin,no,Norwegian,696793.0
+npi_Deva,npi,Deva,Mistral 7B,133204,4.44057739107244,other,ne,Nepali,30133.0
+nso_Latn,nso,Latn,Mistral 7B,63467,2.115778244491116,Latin,nso,Northern Sotho,9139.0
+nya_Latn,nya,Latn,Mistral 7B,61663,2.0556388972230555,Latin,ny,Nyanja,1168.0
+oci_Latn,oci,Latn,Mistral 7B,53240,1.7748441510817747,Latin,oc,Occitan,91092.0
+ory_Orya,ory,Orya,Mistral 7B,359200,11.974530786411975,other,or,Odia,21328.0
+pag_Latn,pag,Latn,Mistral 7B,46311,1.5438543854385438,Latin,pag,Pangasinan,2654.0
+pan_Guru,pan,Guru,Mistral 7B,312044,10.402506917358403,other,pa,Punjabi,59763.0
+pap_Latn,pap,Latn,Mistral 7B,51965,1.7323399006567324,Latin,pap,Papiamento,5861.0
+pbt_Arab,pbt,Arab,Mistral 7B,129017,4.300996766343301,other,ps,Pashto,21384.0
+pes_Arab,pes,Arab,Mistral 7B,120894,4.0302030203020305,other,fa,Persian,1120860.0
+plt_Latn,plt,Latn,Mistral 7B,66302,2.2102876954362105,Latin,mg,Malagasy,104535.0
+pol_Latn,pol,Latn,Mistral 7B,56993,1.8999566623329,Latin,pl,Polish,1716686.0
+por_Latn,por,Latn,Mistral 7B,46535,1.5513217988465513,Latin,pt,Portuguese,1191949.0
+prs_Arab,prs,Arab,Mistral 7B,117979,3.933026635996933,other,fa,Persian,1120860.0
+quy_Latn,quy,Latn,Mistral 7B,61736,2.058072473914058,Latin,qu,Quechua,24734.0
+ron_Latn,ron,Latn,Mistral 7B,54404,1.8136480314698136,Latin,ro,Romanian,551061.0
+run_Latn,run,Latn,Mistral 7B,64281,2.142914291429143,Latin,rn,Rundi,730.0
+rus_Cyrl,rus,Cyrl,Mistral 7B,55637,1.8547521418808548,other,ru,Russian,2133009.0
+sag_Latn,sag,Latn,Mistral 7B,60412,2.013934726806014,Latin,sg,Sango,378.0
+san_Deva,san,Deva,Mistral 7B,138080,4.603126979364603,other,sa,Sanskrit,12593.0
+sat_Olck,sat,Olck,Mistral 7B,369829,12.328866219955328,other,sat,Santali,16717.0
+scn_Latn,scn,Latn,Mistral 7B,57499,1.916825015834917,Latin,scn,Sicilian,26376.0
+shn_Mymr,shn,Mymr,Mistral 7B,368377,12.28046137947128,other,shn,Shan,57100.0
+sin_Sinh,sin,Sinh,Mistral 7B,221950,7.399073240657399,other,si,Sinhala,26041.0
+slk_Latn,slk,Latn,Mistral 7B,58427,1.9477614428109478,Latin,sk,Slovak,262727.0
+slv_Latn,slv,Latn,Mistral 7B,53538,1.7847784778477849,Latin,sl,Slovenian,200125.0
+smo_Latn,smo,Latn,Mistral 7B,66602,2.22028869553622,Latin,sm,Samoan,1208.0
+sna_Latn,sna,Latn,Mistral 7B,63510,2.1172117211721173,Latin,sn,Shona,11930.0
+snd_Arab,snd,Arab,Mistral 7B,129345,4.311931193119312,other,sd,Sindhi,23950.0
+som_Latn,som,Latn,Mistral 7B,65813,2.193986065273194,Latin,so,Somali,14198.0
+sot_Latn,sot,Latn,Mistral 7B,64970,2.165883254992166,Latin,st,Southern Sotho,2303.0
+spa_Latn,spa,Latn,Mistral 7B,47220,1.574157415741574,Latin,es,Spanish,2153891.0
+srd_Latn,srd,Latn,Mistral 7B,57816,1.9273927392739274,Latin,sc,Sardinian,7860.0
+srp_Cyrl,srp,Cyrl,Mistral 7B,57004,1.9003233656699003,other,sr,Serbian,711873.0
+ssw_Latn,ssw,Latn,Mistral 7B,63898,2.13014634796813,Latin,ss,Swati,1197.0
+sun_Latn,sun,Latn,Mistral 7B,55324,1.8443177651098444,Latin,su,Sundanese,63068.0
+swe_Latn,swe,Latn,Mistral 7B,46187,1.5397206387305398,Latin,sv,Swedish,2631551.0
+swh_Latn,swh,Latn,Mistral 7B,58185,1.9396939693969397,Latin,sw,Swahili,139470.0
+szl_Latn,szl,Latn,Mistral 7B,63171,2.105910591059106,Latin,szl,Silesian,61805.0
+tam_Taml,tam,Taml,Mistral 7B,175296,5.843784378437844,other,ta,Tamil,192662.0
+tat_Cyrl,tat,Cyrl,Mistral 7B,80157,2.672167216721672,other,tt,Tatar,710326.0
+tel_Telu,tel,Telu,Mistral 7B,215387,7.18028469513618,other,te,Telugu,132021.0
+tgk_Cyrl,tgk,Cyrl,Mistral 7B,82239,2.7415741574157417,other,tg,Tajik,119816.0
+tgl_Latn,tgl,Latn,Mistral 7B,63126,2.1044104410441045,Latin,tl,Tagalog,50893.0
+tha_Thai,tha,Thai,Mistral 7B,126835,4.228256158949228,other,th,Thai,190453.0
+tir_Ethi,tir,Ethi,Mistral 7B,202472,6.74974164083075,other,ti,Tigrinya,376.0
+tpi_Latn,tpi,Latn,Mistral 7B,60512,2.017268393506017,Latin,tpi,Tok Pisin,1418.0
+tsn_Latn,tsn,Latn,Mistral 7B,65558,2.1854852151881854,Latin,tn,Tswana,6133.0
+tso_Latn,tso,Latn,Mistral 7B,67369,2.2458579191252457,Latin,ts,Tsonga,1329.0
+tuk_Latn,tuk,Latn,Mistral 7B,69756,2.3254325432543252,Latin,tk,Turkmen,7364.0
+tum_Latn,tum,Latn,Mistral 7B,77994,2.6000600060006,Latin,tum,Tumbuka,20270.0
+tur_Latn,tur,Latn,Mistral 7B,66511,2.2172550588392173,Latin,tr,Turkish,712313.0
+twi_Latn,twi,Latn,Mistral 7B,62424,2.081008100810081,Latin,tw,Twi,4749.0
+uig_Arab,uig,Arab,Mistral 7B,150105,5.004000400040004,other,ug,Uyghur,9766.0
+ukr_Cyrl,ukr,Cyrl,Mistral 7B,58092,1.9365936593659365,other,uk,Ukrainian,1445516.0
+urd_Arab,urd,Arab,Mistral 7B,129021,4.301130113011301,other,ur,Urdu,737180.0
+uzn_Latn,uzn,Latn,Mistral 7B,63767,2.1257792445911257,Latin,uz,Uzbek,377128.0
+vec_Latn,vec,Latn,Mistral 7B,50588,1.6864353101976863,Latin,vec,Venetian,69640.0
+vie_Latn,vie,Latn,Mistral 7B,87402,2.9136913691369135,Latin,vi,Vietnamese,1306631.0
+war_Latn,war,Latn,Mistral 7B,63869,2.1291795846251294,Latin,war,Waray,1267104.0
+wol_Latn,wol,Latn,Mistral 7B,56444,1.8816548321498816,Latin,wo,Wolof,1766.0
+xho_Latn,xho,Latn,Mistral 7B,61721,2.0575724239090576,Latin,xh,Xhosa,2603.0
+ydd_Hebr,ydd,Hebr,Mistral 7B,142160,4.739140580724739,other,yi,Yiddish,15860.0
+yor_Latn,yor,Latn,Mistral 7B,85469,2.8492515918258494,Latin,yo,Yoruba,41391.0
+yue_Hant,yue,Hant,Mistral 7B,51417,1.7140714071407142,other,zh,Chinese,1569019.0
+zho_Hans,zho,Hans,Mistral 7B,48335,1.6113277994466113,other,zh,Chinese,1569019.0
+zho_Hant,zho,Hant,Mistral 7B,52695,1.7566756675667567,other,zh,Chinese,1569019.0
+zsm_Latn,zsm,Latn,Mistral 7B,57051,1.901890189018902,Latin,ms,Malay,445826.0
+zul_Latn,zul,Latn,Mistral 7B,66153,2.2053205320532054,Latin,zu,Zulu,13114.0
+ace_Arab,ace,Arab,BLOOM,72311,2.6375474175663847,other,ace,Acehnese,13086.0
+ace_Latn,ace,Latn,BLOOM,47773,1.7425226145316604,Latin,ace,Acehnese,13086.0
+acm_Arab,acm,Arab,BLOOM,31566,1.1513714619200466,other,ar,Arabic,1341488.0
+acq_Arab,acq,Arab,BLOOM,31578,1.1518091625328275,other,ar,Arabic,1341488.0
+aeb_Arab,aeb,Arab,BLOOM,32641,1.1905821418149984,other,ar,Arabic,1341488.0
+afr_Latn,afr,Latn,BLOOM,46205,1.6853297344616283,Latin,af,Afrikaans,147966.0
+ajp_Arab,ajp,Arab,BLOOM,30681,1.1190910417274584,other,ar,Arabic,1341488.0
+als_Latn,als,Latn,BLOOM,59122,2.1564779690691567,Latin,als,Alemannic,31885.0
+amh_Ethi,amh,Ethi,BLOOM,136993,4.996826670557339,other,am,Amharic,15752.0
+apc_Arab,apc,Arab,BLOOM,30869,1.1259483513276918,other,ar,Arabic,1341488.0
+arb_Arab,arb,Arab,BLOOM,31482,1.1483075576305808,other,ar,Arabic,1341488.0
+arb_Latn,arb,Latn,BLOOM,58749,2.142872775021885,Latin,ar,Arabic,1341488.0
+ars_Arab,ars,Arab,BLOOM,31626,1.153559964983951,other,ar,Arabic,1341488.0
+ary_Arab,ary,Arab,BLOOM,34651,1.2638969944557923,other,ary,Moroccan Arabic,21274.0
+arz_Arab,arz,Arab,BLOOM,32052,1.1690983367376715,other,arz,Egyptian Arabic,1634282.0
+asm_Beng,asm,Beng,BLOOM,38571,1.4068791946308725,other,as,Assamese,26844.0
+ast_Latn,ast,Latn,BLOOM,35913,1.3099285088999124,Latin,ast,Asturian,141795.0
+awa_Deva,awa,Deva,BLOOM,39078,1.4253720455208638,other,awa,Awadhi,3023.0
+ayr_Latn,ayr,Latn,BLOOM,53160,1.9390137146192004,Latin,ay,Aymara,5306.0
+azb_Arab,azb,Arab,BLOOM,49492,1.8052232273125182,other,azb,South Azerbaijani,244984.0
+azj_Latn,azj,Latn,BLOOM,62971,2.296870440618617,Latin,az,Azerbaijani,219837.0
+bak_Cyrl,bak,Cyrl,BLOOM,97380,3.551940472716662,other,ba,Bashkir,64321.0
+bam_Latn,bam,Latn,BLOOM,51595,1.8819302597023635,Latin,bm,Bambara,931.0
+ban_Latn,ban,Latn,BLOOM,39711,1.448460752845054,Latin,ban,Balinese,39645.0
+bel_Cyrl,bel,Cyrl,BLOOM,87635,3.19649110008754,other,be,Belarusian,277874.0
+ben_Beng,ben,Beng,BLOOM,32228,1.175517945725124,other,bn,Bangla,193524.0
+bjn_Arab,bjn,Arab,BLOOM,67126,2.448424277793989,other,bjn,Banjar,12564.0
+bjn_Latn,bjn,Latn,BLOOM,35710,1.302524073533703,Latin,bjn,Banjar,12564.0
+bod_Tibt,bod,Tibt,BLOOM,181108,6.605923548292967,other,bo,Tibetan,8114.0
+bos_Latn,bos,Latn,BLOOM,50064,1.826086956521739,Latin,bs,Bosnian,99218.0
+bug_Latn,bug,Latn,BLOOM,46326,1.689743215640502,Latin,bug,Buginese,15974.0
+bul_Cyrl,bul,Cyrl,BLOOM,67976,2.4794280711992998,other,bg,Bulgarian,313459.0
+cat_Latn,cat,Latn,BLOOM,32371,1.1807338780274292,Latin,ca,Catalan,809468.0
+ceb_Latn,ceb,Latn,BLOOM,48782,1.7793259410563176,Latin,ceb,Cebuano,6116380.0
+ces_Latn,ces,Latn,BLOOM,55327,2.0180551502772106,Latin,cs,Czech,603661.0
+ckb_Arab,ckb,Arab,BLOOM,87538,3.192953020134228,other,ckb,Central Kurdish,85516.0
+crh_Latn,crh,Latn,BLOOM,56401,2.057229355121097,Latin,crh,Crimean Tatar,29955.0
+cym_Latn,cym,Latn,BLOOM,57725,2.1055223227312516,Latin,cy,Welsh,284935.0
+dan_Latn,dan,Latn,BLOOM,45725,1.667821709950394,Latin,da,Danish,317056.0
+deu_Latn,deu,Latn,BLOOM,46141,1.6829953311934636,Latin,de,German,3169348.0
+dik_Latn,dik,Latn,BLOOM,49471,1.8044572512401518,Latin,din,Dinka,340.0
+dzo_Tibt,dzo,Tibt,BLOOM,198571,7.242887365042311,other,dz,Dzongkha,386.0
+ell_Grek,ell,Grek,BLOOM,103750,3.7842865480011674,other,el,Greek,275759.0
+eng_Latn,eng,Latn,BLOOM,27416,1.0,Latin,en,English,7273420.0
+epo_Latn,epo,Latn,BLOOM,44943,1.6392982200175081,Latin,eo,Esperanto,391492.0
+est_Latn,est,Latn,BLOOM,48463,1.7676903997665596,Latin,et,Estonian,263347.0
+eus_Latn,eus,Latn,BLOOM,31468,1.1477969069156697,Latin,eu,Basque,504105.0
+ewe_Latn,ewe,Latn,BLOOM,57605,2.1011453166034433,Latin,ee,Ewe,1481.0
+fao_Latn,fao,Latn,BLOOM,53673,1.9577254158155821,Latin,fo,Faroese,14223.0
+fij_Latn,fij,Latn,BLOOM,54575,1.9906259118762766,Latin,fj,Fijian,1729.0
+fin_Latn,fin,Latn,BLOOM,51705,1.8859425153195215,Latin,fi,Finnish,629554.0
+fon_Latn,fon,Latn,BLOOM,60549,2.2085278669390136,Latin,fon,Fon,5652.0
+fra_Latn,fra,Latn,BLOOM,33021,1.2044426612197257,Latin,fr,French,2792570.0
+fur_Latn,fur,Latn,BLOOM,46633,1.700941056317479,Latin,fur,Friulian,6086.0
+fuv_Latn,fuv,Latn,BLOOM,45136,1.6463379048730669,Latin,ff,Fula,22896.0
+gaz_Latn,gaz,Latn,BLOOM,59817,2.1818281295593813,Latin,om,Oromo,1973.0
+gla_Latn,gla,Latn,BLOOM,61293,2.235665304931427,Latin,gd,Scottish Gaelic,15957.0
+gle_Latn,gle,Latn,BLOOM,58973,2.151043186460461,Latin,ga,Irish,64691.0
+glg_Latn,glg,Latn,BLOOM,34743,1.267252699153779,Latin,gl,Galician,250296.0
+grn_Latn,grn,Latn,BLOOM,51174,1.8665742632039686,Latin,gn,Guarani,6039.0
+guj_Gujr,guj,Gujr,BLOOM,37103,1.3533338196673474,other,gu,Gujarati,30945.0
+hat_Latn,hat,Latn,BLOOM,42834,1.5623723373212723,Latin,ht,Haitian Creole,72154.0
+hau_Latn,hau,Latn,BLOOM,48410,1.765757222060111,Latin,ha,Hausa,122341.0
+heb_Hebr,heb,Hebr,BLOOM,79336,2.8937846512985117,other,he,Hebrew,410181.0
+hin_Deva,hin,Deva,BLOOM,35151,1.282134519988328,other,hi,Hindi,172543.0
+hrv_Latn,hrv,Latn,BLOOM,49080,1.7901955062737087,Latin,hr,Croatian,237097.0
+hun_Latn,hun,Latn,BLOOM,56637,2.065837467172454,Latin,hu,Hungarian,577238.0
+hye_Armn,hye,Armn,BLOOM,117296,4.278377589728626,other,hy,Armenian,333734.0
+ibo_Latn,ibo,Latn,BLOOM,47144,1.7195798074117303,Latin,ig,Igbo,49343.0
+ilo_Latn,ilo,Latn,BLOOM,52138,1.9017362124306973,Latin,ilo,Iloko,15528.0
+ind_Latn,ind,Latn,BLOOM,26404,0.9630872483221476,Latin,id,Indonesian,806703.0
+isl_Latn,isl,Latn,BLOOM,54475,1.9869784067697696,Latin,is,Icelandic,60663.0
+ita_Latn,ita,Latn,BLOOM,44436,1.6208053691275168,Latin,it,Italian,1998904.0
+jav_Latn,jav,Latn,BLOOM,38412,1.4010796615115262,Latin,jv,Javanese,75687.0
+jpn_Jpan,jpn,Jpan,BLOOM,48459,1.7675444995622993,other,ja,Japanese,1531143.0
+kab_Latn,kab,Latn,BLOOM,55274,2.0161219725707618,Latin,kab,Kabyle,7214.0
+kan_Knda,kan,Knda,BLOOM,35693,1.3019039976655968,other,kn,Kannada,35395.0
+kas_Arab,kas,Arab,BLOOM,64279,2.3445798074117303,other,ks,Kashmiri,12003.0
+kas_Deva,kas,Deva,BLOOM,50734,1.850525240735337,other,ks,Kashmiri,12003.0
+kat_Geor,kat,Geor,BLOOM,135058,4.926247446746426,other,ka,Georgian,202549.0
+kaz_Cyrl,kaz,Cyrl,BLOOM,88293,3.220491683688357,other,kk,Kazakh,246600.0
+kbp_Latn,kbp,Latn,BLOOM,90712,3.3087248322147653,Latin,kbp,Kabiye,1716.0
+khk_Cyrl,khk,Cyrl,BLOOM,92370,3.3692004668806534,other,mn,Mongolian,28966.0
+khm_Khmr,khm,Khmr,BLOOM,171499,6.255434782608695,other,km,Khmer,13155.0
+kik_Latn,kik,Latn,BLOOM,67248,2.452874234023928,Latin,ki,Kikuyu,3066.0
+kin_Latn,kin,Latn,BLOOM,43132,1.5732419025386635,Latin,rw,Kinyarwanda,11410.0
+kir_Cyrl,kir,Cyrl,BLOOM,82884,3.0231981324773853,other,ky,Kyrgyz,77821.0
+kmr_Latn,kmr,Latn,BLOOM,55472,2.0233440326816456,Latin,ku,Kurdish,92463.0
+knc_Arab,knc,Arab,BLOOM,57654,2.102932594105632,other,knc,Central Kanuri,2170.0
+knc_Latn,knc,Latn,BLOOM,55001,2.006164283629997,Latin,knc,Central Kanuri,2170.0
+kon_Latn,kon,Latn,BLOOM,47795,1.7433250656550918,Latin,kg,Kongo,2160.0
+kor_Hang,kor,Hang,BLOOM,75412,2.7506565509191714,other,ko,Korean,775893.0
+lao_Laoo,lao,Laoo,BLOOM,236679,8.632878611030055,other,lo,Lao,5679.0
+lij_Latn,lij,Latn,BLOOM,49608,1.8094543332360666,Latin,lij,Ligurian,11691.0
+lim_Latn,lim,Latn,BLOOM,48186,1.7575868106215349,Latin,li,Limburgish,15224.0
+lin_Latn,lin,Latn,BLOOM,45308,1.6526116136562592,Latin,ln,Lingala,5386.0
+lit_Latn,lit,Latn,BLOOM,52677,1.921396264954771,Latin,lt,Lithuanian,227411.0
+lmo_Latn,lmo,Latn,BLOOM,50290,1.8343303180624453,Latin,lmo,Lombard,80513.0
+ltg_Latn,ltg,Latn,BLOOM,54222,1.9777502188503064,Latin,ltg,Latgalian,1164.0
+ltz_Latn,ltz,Latn,BLOOM,51645,1.8837540122556171,Latin,lb,Luxembourgish,68332.0
+lug_Latn,lug,Latn,BLOOM,45834,1.6717974905164867,Latin,lg,Ganda,6222.0
+lvs_Latn,lvs,Latn,BLOOM,56714,2.0686460461044645,Latin,lv,Latvian,147428.0
+mag_Deva,mag,Deva,BLOOM,39723,1.4488984534578349,other,mag,Magahi,3833.0
+mai_Deva,mai,Deva,BLOOM,42683,1.5568646046104464,other,mai,Maithili,14365.0
+mal_Mlym,mal,Mlym,BLOOM,37928,1.3834257367960314,other,ml,Malayalam,89545.0
+mar_Deva,mar,Deva,BLOOM,33417,1.218886781441494,other,mr,Marathi,104598.0
+min_Arab,min,Arab,BLOOM,70752,2.580682812955938,other,min,Minangkabau,230224.0
+min_Latn,min,Latn,BLOOM,39692,1.4477677268748177,Latin,min,Minangkabau,230224.0
+mkd_Cyrl,mkd,Cyrl,BLOOM,68473,2.49755617157864,other,mk,Macedonian,167338.0
+mlt_Latn,mlt,Latn,BLOOM,61545,2.244857017799825,Latin,mt,Maltese,8119.0
+mni_Beng,mni,Beng,BLOOM,64538,2.3540268456375837,other,mni,Manipuri,10534.0
+mos_Latn,mos,Latn,BLOOM,53758,1.9608257951561132,Latin,mos,Mossi,1329.0
+mri_Latn,mri,Latn,BLOOM,57951,2.113765684271958,Latin,mi,Māori,8070.0
+mya_Mymr,mya,Mymr,BLOOM,273985,9.993616866063613,other,my,Burmese,113665.0
+nld_Latn,nld,Latn,BLOOM,46924,1.7115552961774148,Latin,nl,Dutch,2233502.0
+nno_Latn,nno,Latn,BLOOM,45031,1.6425080245112342,Latin,nn,Norwegian Nynorsk,181608.0
+nob_Latn,nob,Latn,BLOOM,44165,1.6109206302888823,Latin,no,Norwegian,696793.0
+npi_Deva,npi,Deva,BLOOM,32222,1.1752990954187337,other,ne,Nepali,30133.0
+nso_Latn,nso,Latn,BLOOM,53133,1.9380288882404435,Latin,nso,Northern Sotho,9139.0
+nya_Latn,nya,Latn,BLOOM,48430,1.7664867230814123,Latin,ny,Nyanja,1168.0
+oci_Latn,oci,Latn,BLOOM,40777,1.48734315728042,Latin,oc,Occitan,91092.0
+ory_Orya,ory,Orya,BLOOM,37512,1.3682521155529617,other,or,Odia,21328.0
+pag_Latn,pag,Latn,BLOOM,39113,1.4266486723081413,Latin,pag,Pangasinan,2654.0
+pan_Guru,pan,Guru,BLOOM,39572,1.4433907207470091,other,pa,Punjabi,59763.0
+pap_Latn,pap,Latn,BLOOM,42207,1.5395024803034725,Latin,pap,Papiamento,5861.0
+pbt_Arab,pbt,Arab,BLOOM,68771,2.5084257367960316,other,ps,Pashto,21384.0
+pes_Arab,pes,Arab,BLOOM,48362,1.7640064196089875,other,fa,Persian,1120860.0
+plt_Latn,plt,Latn,BLOOM,56531,2.0619711117595565,Latin,mg,Malagasy,104535.0
+pol_Latn,pol,Latn,BLOOM,58275,2.1255836008170412,Latin,pl,Polish,1716686.0
+por_Latn,por,Latn,BLOOM,30722,1.1205865188211264,Latin,pt,Portuguese,1191949.0
+prs_Arab,prs,Arab,BLOOM,45066,1.643784651298512,other,fa,Persian,1120860.0
+quy_Latn,quy,Latn,BLOOM,50339,1.8361175955646338,Latin,qu,Quechua,24734.0
+ron_Latn,ron,Latn,BLOOM,52314,1.90815582141815,Latin,ro,Romanian,551061.0
+run_Latn,run,Latn,BLOOM,45084,1.644441202217683,Latin,rn,Rundi,730.0
+rus_Cyrl,rus,Cyrl,BLOOM,67317,2.4553910125474174,other,ru,Russian,2133009.0
+sag_Latn,sag,Latn,BLOOM,49258,1.7966880653632915,Latin,sg,Sango,378.0
+san_Deva,san,Deva,BLOOM,44507,1.6233950977531368,other,sa,Sanskrit,12593.0
+sat_Olck,sat,Olck,BLOOM,346022,12.621170119638167,other,sat,Santali,16717.0
+scn_Latn,scn,Latn,BLOOM,49189,1.7941712868398016,Latin,scn,Sicilian,26376.0
+shn_Mymr,shn,Mymr,BLOOM,328787,11.99252261453166,other,shn,Shan,57100.0
+sin_Sinh,sin,Sinh,BLOOM,221351,8.07378902830464,other,si,Sinhala,26041.0
+slk_Latn,slk,Latn,BLOOM,54759,1.9973373212722498,Latin,sk,Slovak,262727.0
+slv_Latn,slv,Latn,BLOOM,49448,1.803618325065655,Latin,sl,Slovenian,200125.0
+smo_Latn,smo,Latn,BLOOM,58028,2.1165742632039684,Latin,sm,Samoan,1208.0
+sna_Latn,sna,Latn,BLOOM,49412,1.8023052232273125,Latin,sn,Shona,11930.0
+snd_Arab,snd,Arab,BLOOM,68324,2.4921213889699447,other,sd,Sindhi,23950.0
+som_Latn,som,Latn,BLOOM,56023,2.0434417858185,Latin,so,Somali,14198.0
+sot_Latn,sot,Latn,BLOOM,53626,1.9560110884155237,Latin,st,Southern Sotho,2303.0
+spa_Latn,spa,Latn,BLOOM,33084,1.2067405894368253,Latin,es,Spanish,2153891.0
+srd_Latn,srd,Latn,BLOOM,47468,1.7313977239568135,Latin,sc,Sardinian,7860.0
+srp_Cyrl,srp,Cyrl,BLOOM,70251,2.5624088123723374,other,sr,Serbian,711873.0
+ssw_Latn,ssw,Latn,BLOOM,50160,1.829588561423986,Latin,ss,Swati,1197.0
+sun_Latn,sun,Latn,BLOOM,40208,1.4665888532243945,Latin,su,Sundanese,63068.0
+swe_Latn,swe,Latn,BLOOM,45032,1.6425444995622993,Latin,sv,Swedish,2631551.0
+swh_Latn,swh,Latn,BLOOM,34118,1.2444557922381092,Latin,sw,Swahili,139470.0
+szl_Latn,szl,Latn,BLOOM,59066,2.154435366209513,Latin,szl,Silesian,61805.0
+tam_Taml,tam,Taml,BLOOM,35208,1.284213597899037,other,ta,Tamil,192662.0
+tat_Cyrl,tat,Cyrl,BLOOM,85949,3.1349941639918297,other,tt,Tatar,710326.0
+tel_Telu,tel,Telu,BLOOM,36417,1.3283119346367085,other,te,Telugu,132021.0
+tgk_Cyrl,tgk,Cyrl,BLOOM,89809,3.2757878611030056,other,tg,Tajik,119816.0
+tgl_Latn,tgl,Latn,BLOOM,50746,1.850962941348118,Latin,tl,Tagalog,50893.0
+tha_Thai,tha,Thai,BLOOM,125540,4.579077910709075,other,th,Thai,190453.0
+tir_Ethi,tir,Ethi,BLOOM,140479,5.123978698570178,other,ti,Tigrinya,376.0
+tpi_Latn,tpi,Latn,BLOOM,52802,1.9259556463379048,Latin,tpi,Tok Pisin,1418.0
+tsn_Latn,tsn,Latn,BLOOM,54801,1.9988692734169828,Latin,tn,Tswana,6133.0
+tso_Latn,tso,Latn,BLOOM,54985,2.005580682812956,Latin,ts,Tsonga,1329.0
+tuk_Latn,tuk,Latn,BLOOM,60046,2.190180916253283,Latin,tk,Turkmen,7364.0
+tum_Latn,tum,Latn,BLOOM,60250,2.197621826670557,Latin,tum,Tumbuka,20270.0
+tur_Latn,tur,Latn,BLOOM,53719,1.9594032681645754,Latin,tr,Turkish,712313.0
+twi_Latn,twi,Latn,BLOOM,49465,1.8042384009337613,Latin,tw,Twi,4749.0
+uig_Arab,uig,Arab,BLOOM,99702,3.636635541289758,other,ug,Uyghur,9766.0
+ukr_Cyrl,ukr,Cyrl,BLOOM,74789,2.727932594105632,other,uk,Ukrainian,1445516.0
+urd_Arab,urd,Arab,BLOOM,37160,1.3554128975780566,other,ur,Urdu,737180.0
+uzn_Latn,uzn,Latn,BLOOM,54156,1.9753428654800116,Latin,uz,Uzbek,377128.0
+vec_Latn,vec,Latn,BLOOM,43203,1.5758316311642837,Latin,vec,Venetian,69640.0
+vie_Latn,vie,Latn,BLOOM,34670,1.2645900204260285,Latin,vi,Vietnamese,1306631.0
+war_Latn,war,Latn,BLOOM,49384,1.8012839217974905,Latin,war,Waray,1267104.0
+wol_Latn,wol,Latn,BLOOM,46231,1.68627808578932,Latin,wo,Wolof,1766.0
+xho_Latn,xho,Latn,BLOOM,45474,1.658666472133061,Latin,xh,Xhosa,2603.0
+ydd_Hebr,ydd,Hebr,BLOOM,120210,4.384665888532244,other,yi,Yiddish,15860.0
+yor_Latn,yor,Latn,BLOOM,44323,1.6166836883571638,Latin,yo,Yoruba,41391.0
+yue_Hant,yue,Hant,BLOOM,25025,0.9127881529034141,other,zh,Chinese,1569019.0
+zho_Hans,zho,Hans,BLOOM,25070,0.9144295302013423,other,zh,Chinese,1569019.0
+zho_Hant,zho,Hant,BLOOM,25789,0.9406550919171287,other,zh,Chinese,1569019.0
+zsm_Latn,zsm,Latn,BLOOM,29177,1.0642325649255908,Latin,ms,Malay,445826.0
+zul_Latn,zul,Latn,BLOOM,48158,1.756565509191713,Latin,zu,Zulu,13114.0

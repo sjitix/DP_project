@@ -1,0 +1,6 @@
+pandas>=3.0,<4
+matplotlib>=3.9
+requests
+tiktoken>=0.7
+transformers
+beautifulsoup4
