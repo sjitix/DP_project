@@ -1,0 +1,47 @@
+﻿Token tax project
+                                         
+
+
+What the project is about:
+LLMs read text in tokens, which are small pieces of text from a fixed list called the vocabulary of the model. You pay for every token, and a model can only read a limited number of tokens at once. So if a language needs more tokens for the same text, it is more expensive to use. For example, GPT-4 needs 8 tokens for "The cat is sleeping on the table." but 9 tokens for the Romanian "Pisica doarme pe masă.", even though the Romanian sentence has fewer words. The English words are whole tokens, while the Romanian words are cut into pieces (P / is / ica / do / arme / pe / mas / ă / .). A tokenizer builds its vocabulary from a lot of text, so text that is common becomes whole tokens. That is why I expected languages with more text on the web to need fewer tokens.
+
+
+Research question
+Do LLM tokenizers need more tokens for the same text in some languages, and is this related to the web presence of the language and to the vocabulary of the tokenizer? I split this into three parts: how many more tokens than English each language needs, whether languages with more web presence need fewer tokens, and how each vocabulary is divided between writing systems and whether that goes together with the number of tokens a language needs. 
+
+
+Data
+1. FLORES-200 (https://github.com/facebookresearch/flores/tree/main/flores200 ): the same text translated into 204 languages. Text files, downloaded as a .tar.gz with requests.
+2. Five tokenizers: GPT-4 and GPT-4o from OpenAI, loaded with tiktoken (https://github.com/openai/tiktoken ), and Qwen 2.5 (https://huggingface.co/Qwen/Qwen2.5-7B-Instruct ), Mistral 7B (https://huggingface.co/mistralai/Mistral-7B-v0.1 ) and BLOOM (https://huggingface.co/bigscience/bloom ), loaded from Hugging Face with transformers (https://huggingface.co/docs/transformers).
+3. List of Wikipedias (https://meta.wikimedia.org/wiki/List_of_Wikipedias ): the number of articles of every Wikipedia, which I use as my measure of web presence.
+4. ISO Code tables (https://iso639-3.sil.org/code_tables/download_tables ): language codes, to connect a FLORES code (ron) to a Wikipedia code (ro).
+
+
+
+
+What I did
+The project has three py files and they use the results of each other.
+1. token_counts.py counts the tokens of all sentences of every language with every tokenizer. Then it divides the total of each language by the total of English. (this is the token ratio)
+2. web_presence.py finds the Wikipedia of every language. It tries the 2 letter code of the language, then its own 3 letter code, then the code of the bigger language it belongs to (its macrolanguage). For example, all Arabic dialects get the Arabic Wikipedia. Then it computes the correlation between the number of articles and the token ratio for every tokenizer, for all languages, for the languages written with Latin letters and for the other scripts.
+3. vocabulary.py reads all tokens of the five vocabularies and finds the writing system of every token from the Unicode name of its first letter (for example LATIN or ARABIC). Then, for every writing systems, it compares the number of tokens in the vocabulary with the token ratio and the Wikipedia size of the languages that use it.
+
+
+The results are shown on the html page index.html
+
+
+Main findings
+Almost every language needs more tokens than English for the same text. A typical language needs 1.7 to 2.3 times as many, depending on the tokenizer, and the most expensive ones up to 15 times as many. In all five tokenizers, languages with a bigger Wikipedia need fewer tokens (correlations from -0.19 to -0.59),and this link is stronger when I look at the languages with Latin letters and the languages with other scripts separately. Between writing systems, more Wikipedia articles go with more tokens in the vocabulary (0.60 to 0.91), and more tokens in the vocabulary go with fewer tokens for the same text (-0.87 to -0.96).
+
+
+Limitations
+The number of Wikipedia articles is only a rough measure of web presence.Also, it is important to take into account that the data is pulled from wikipedia from one date, and may change as Wikipedia articles get added. There are also languages with no wikipedia articles.
+
+
+Since the training text of the model isn’t available, it limits a possible specific analysis of what causes the differences. As tokenizers change with new models, the results may not be as representative in the future.
+
+
+Since the analysis in vocabulary.py groups the languages in writing systems groups,
+it may not explain differences between languages that use the same writing system.
+
+
+ Finally, these are correlations, so they do not show what causes the token tax.
