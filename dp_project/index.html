@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <link href="styles.css" rel="stylesheet">
+    <title>The token tax</title>
+</head>
+<body>
+    <nav>
+        <a href="#part1">1. Token ratio</a>
+        <a href="#part2">2. Web presence</a>
+        <a href="#part3">3. Vocabulary</a>
+        <a href="#conclusion">Conclusion</a>
+    </nav>
+
+    <h1>The token tax</h1>
+
+    <p class="highlight">Do LLM tokenizers need more tokens for the same text in some languages, and is this
+        related to the web presence of the language and to the vocabulary of the tokenizer?</p>
+    <p>The <b>token ratio</b> of a language is the number of tokens it needs for a text, divided by the
+        number of tokens English needs for the same text. </p>
+
+    <h2 id="part1">1. How many more tokens does each language need?</h2>
+    <img src="results/median_ratio.png" alt="bar chart of the median token ratio of each tokenizer">
+    <p>Each bar is the median token ratio of one tokenizer over 204 languages: a typical language needs 1.7
+        to 2.3 times as many tokens as English.</p>
+
+    <img src="results/most_expensive.png" alt="bar chart of the 20 languages that need the most tokens with Qwen 2.5">
+    <p>The 20 most expensive languages with Qwen 2.5 need 5 to 10 times as many tokens as English, and none
+        of them is written with Latin letters.</p>
+
+    <h2 id="part2">2. Do languages with more web presence need fewer tokens?</h2>
+    <p>
+        <label for="choose2">Choose a tokenizer:</label>
+        <select id="choose2" onchange="document.getElementById('chart2').src = this.value">
+            <option value="results/ratio_vs_wikipedia_GPT-4.png">GPT-4</option>
+            <option value="results/ratio_vs_wikipedia_GPT-4o.png">GPT-4o</option>
+            <option value="results/ratio_vs_wikipedia_Qwen_2.5.png" selected>Qwen 2.5</option>
+            <option value="results/ratio_vs_wikipedia_Mistral_7B.png">Mistral 7B</option>
+            <option value="results/ratio_vs_wikipedia_BLOOM.png">BLOOM</option>
+        </select>
+    </p>
+    <img id="chart2" src="results/ratio_vs_wikipedia_Qwen_2.5.png" alt="scatter plot of the token ratio against the number of Wikipedia articles">
+    <p>Every dot is a language, and the size of its Wikipedia is my measure of web presence. In most cases,  languages with a
+        bigger Wikipedia need fewer tokensbut d, and most other scriptsneed more tokens than Latin.</p>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Tokenizer</th>
+                <th>All 186 languages</th>
+                <th>Latin script (113)</th>
+                <th>Other scripts (73)</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>GPT-4</td>
+                <td>-0.19</td>
+                <td>-0.51</td>
+                <td>-0.65</td>
+            </tr>
+            <tr>
+                <td>GPT-4o</td>
+                <td>-0.59</td>
+                <td>-0.63</td>
+                <td>-0.74</td>
+            </tr>
+            <tr>
+                <td>Qwen 2.5</td>
+                <td>-0.40</td>
+                <td>-0.53</td>
+                <td>-0.64</td>
+            </tr>
+            <tr>
+                <td>Mistral 7B</td>
+                <td>-0.22</td>
+                <td>-0.42</td>
+                <td>-0.62</td>
+            </tr>
+            <tr>
+                <td>BLOOM</td>
+                <td>-0.29</td>
+                <td>-0.31</td>
+                <td>-0.43</td>
+            </tr>
+        </tbody>
+    </table>
+    <p>The correlation is a number between -1 and 1: close to -1 means that when one goes up, the other goes down, close to 1 means they go up together, and 0 means there is no link. All the numbers here are negative, and on the graph you see this as dots that go down from left to right: the bigger the Wikipedia, the fewer tokens a language needs.</p>
+
+    <h2 id="part3">3. How is each vocabulary divided between writing systems?</h2>
+    <img src="results/vocabulary_share.png" alt="stacked bar chart of how each vocabulary is divided between writing systems">
+    <p>In every vocabulary the biggest group is tokens with Latin letters (48% to 90%).</p>
+
+    <p>
+        <label for="choose3">Choose a tokenizer:</label>
+        <select id="choose3" onchange="document.getElementById('chart3').src = this.value">
+            <option value="results/writing_systems_GPT-4.png" selected>GPT-4</option>
+            <option value="results/writing_systems_GPT-4o.png">GPT-4o</option>
+            <option value="results/writing_systems_Qwen_2.5.png">Qwen 2.5</option>
+            <option value="results/writing_systems_Mistral_7B.png">Mistral 7B</option>
+            <option value="results/writing_systems_BLOOM.png">BLOOM</option>
+        </select>
+    </p>
+    <img id="chart3" src="results/writing_systems_GPT-4.png" alt="horizontal bar chart of the median token ratio of each writing system, from most vocabulary tokens at the top to fewest at the bottom">
+    <p>Each bar is a writing system, from most tokens in the vocabulary at the top to fewest at the bottom.
+        The fewer tokens a writing system has, the more tokens its languages need.</p>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Tokenizer</th>
+                <th>Wikipedia articles and vocabulary tokens</th>
+                <th>Vocabulary tokens and token ratio</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>GPT-4</td>
+                <td>0.82</td>
+                <td>-0.87</td>
+            </tr>
+            <tr>
+                <td>GPT-4o</td>
+                <td>0.91</td>
+                <td>-0.95</td>
+            </tr>
+            <tr>
+                <td>Qwen 2.5</td>
+                <td>0.76</td>
+                <td>-0.90</td>
+            </tr>
+            <tr>
+                <td>Mistral 7B</td>
+                <td>0.82</td>
+                <td>-0.96</td>
+            </tr>
+            <tr>
+                <td>BLOOM</td>
+                <td>0.60</td>
+                <td>-0.88</td>
+            </tr>
+        </tbody>
+    </table>
+    <p> More Wikipedia articles go with more tokens in
+        the vocabulary, and more tokens in the vocabulary go with fewer tokens for the same text.</p>
+
+    <h2 id="conclusion">Conclusion</h2>
+    The following correlations are observable:
+    <ol>
+
+        <li>Almost every language needs more tokens than English for the same text: a typical language 1.7 to
+            2.3 times as many, the most expensive ones up to 15 times.</li>
+        <li>Languages with a bigger Wikipedia need fewer tokens, in all five tokenizers.</li>
+        <li> Writing systems with more Wikipedia articles have more tokens in the vocabulary, and writing systems
+            with more tokens in the vocabulary need fewer tokens.</li>
+    </ol>
+
+</body>
+</html>
